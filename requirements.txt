@@ -1,0 +1,6 @@
+pyttsx3
+pystray
+pillow
+vosk
+sounddevice
+pywin32

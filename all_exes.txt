@@ -1,0 +1,2167 @@
+C:\Program Files\Adobe\Adobe After Effects 2023\Support Files\Adobe Analysis Server.exe
+C:\Program Files\Adobe\Adobe After Effects 2023\Support Files\AdobeCrashReport.exe
+C:\Program Files\Adobe\Adobe After Effects 2023\Support Files\aerender.exe
+C:\Program Files\Adobe\Adobe After Effects 2023\Support Files\AfterFX.exe
+C:\Program Files\Adobe\Adobe After Effects 2023\Support Files\crashpad_handler.exe
+C:\Program Files\Adobe\Adobe After Effects 2023\Support Files\CRLogTransport.exe
+C:\Program Files\Adobe\Adobe After Effects 2023\Support Files\CRWindowsClientService.exe
+C:\Program Files\Adobe\Adobe After Effects 2023\Support Files\dynamiclinkmanager.exe
+C:\Program Files\Adobe\Adobe After Effects 2023\Support Files\GPUSniffer.exe
+C:\Program Files\Adobe\Adobe After Effects 2023\Support Files\ImporterREDServer.exe
+C:\Program Files\Adobe\Adobe After Effects 2023\Support Files\LogTransport2.exe
+C:\Program Files\Adobe\Adobe After Effects 2023\Support Files\TeamProjectsLocalHub.exe
+C:\Program Files\Adobe\Adobe After Effects 2023\Support Files\CEPHtmlEngine\CEPHtmlEngine.exe
+C:\Program Files\Adobe\Adobe After Effects 2023\Support Files\com.adobe.frameio\bin\FrameioHelper.exe
+C:\Program Files\Adobe\Adobe After Effects 2023\Support Files\packages\setup.exe
+C:\Program Files\Adobe\Adobe After Effects 2023\Support Files\Plug-ins\Effects\mochaAE\MochaAE.bundle\Contents\Win64\mochaui\bin\mocha4ae_adobe.exe
+C:\Program Files\Adobe\Adobe After Effects 2023\Support Files\Plug-ins\Format\ProImport\Supporting Files\Automatic Duck.exe
+C:\Program Files\Adobe\Adobe Creative Cloud Experience\CCXProcess.exe
+C:\Program Files\Adobe\Adobe Creative Cloud Experience\libs\node.exe
+C:\Program Files\Adobe\Adobe Premiere Pro 2023\Adobe Premiere Pro.exe
+C:\Program Files\Adobe\Adobe Premiere Pro 2023\AdobeCrashReport.exe
+C:\Program Files\Adobe\Adobe Premiere Pro 2023\crashpad_handler.exe
+C:\Program Files\Adobe\Adobe Premiere Pro 2023\CRLogTransport.exe
+C:\Program Files\Adobe\Adobe Premiere Pro 2023\CRWindowsClientService.exe
+C:\Program Files\Adobe\Adobe Premiere Pro 2023\dvaaudiofilterscan.exe
+C:\Program Files\Adobe\Adobe Premiere Pro 2023\dynamiclinkmanager.exe
+C:\Program Files\Adobe\Adobe Premiere Pro 2023\GPUSniffer.exe
+C:\Program Files\Adobe\Adobe Premiere Pro 2023\ImporterREDServer.exe
+C:\Program Files\Adobe\Adobe Premiere Pro 2023\LogTransport2.exe
+C:\Program Files\Adobe\Adobe Premiere Pro 2023\MPEGHDVExport.exe
+C:\Program Files\Adobe\Adobe Premiere Pro 2023\PProHeadless.exe
+C:\Program Files\Adobe\Adobe Premiere Pro 2023\TeamProjectsLocalHub.exe
+C:\Program Files\Adobe\Adobe Premiere Pro 2023\CEP\extensions\com.adobe.frameio\bin\FrameioHelper.exe
+C:\Program Files\Adobe\Adobe Premiere Pro 2023\CEPHtmlEngine\CEPHtmlEngine.exe
+C:\Program Files\Adobe\Adobe Premiere Pro 2023\PlugIns\(AfterEffectsLib)\Effects\mochaAE\MochaAE.bundle\Contents\Win64\mochaui\bin\mocha4ae_adobe.exe
+C:\Program Files\Android\Android Studio\uninstall.exe
+C:\Program Files\Android\Android Studio\bin\elevator.exe
+C:\Program Files\Android\Android Studio\bin\fsnotifier.exe
+C:\Program Files\Android\Android Studio\bin\launcher.exe
+C:\Program Files\Android\Android Studio\bin\profiler.exe
+C:\Program Files\Android\Android Studio\bin\restarter.exe
+C:\Program Files\Android\Android Studio\bin\runnerw.exe
+C:\Program Files\Android\Android Studio\bin\studio64.exe
+C:\Program Files\Android\Android Studio\bin\WinProcessListHelper.exe
+C:\Program Files\Android\Android Studio\jbr\bin\jabswitch.exe
+C:\Program Files\Android\Android Studio\jbr\bin\jaccessinspector.exe
+C:\Program Files\Android\Android Studio\jbr\bin\jaccesswalker.exe
+C:\Program Files\Android\Android Studio\jbr\bin\jar.exe
+C:\Program Files\Android\Android Studio\jbr\bin\jarsigner.exe
+C:\Program Files\Android\Android Studio\jbr\bin\java.exe
+C:\Program Files\Android\Android Studio\jbr\bin\javac.exe
+C:\Program Files\Android\Android Studio\jbr\bin\javadoc.exe
+C:\Program Files\Android\Android Studio\jbr\bin\javap.exe
+C:\Program Files\Android\Android Studio\jbr\bin\javaw.exe
+C:\Program Files\Android\Android Studio\jbr\bin\jcmd.exe
+C:\Program Files\Android\Android Studio\jbr\bin\jdb.exe
+C:\Program Files\Android\Android Studio\jbr\bin\jdeprscan.exe
+C:\Program Files\Android\Android Studio\jbr\bin\jdeps.exe
+C:\Program Files\Android\Android Studio\jbr\bin\jfr.exe
+C:\Program Files\Android\Android Studio\jbr\bin\jhsdb.exe
+C:\Program Files\Android\Android Studio\jbr\bin\jimage.exe
+C:\Program Files\Android\Android Studio\jbr\bin\jinfo.exe
+C:\Program Files\Android\Android Studio\jbr\bin\jlink.exe
+C:\Program Files\Android\Android Studio\jbr\bin\jmap.exe
+C:\Program Files\Android\Android Studio\jbr\bin\jmod.exe
+C:\Program Files\Android\Android Studio\jbr\bin\jps.exe
+C:\Program Files\Android\Android Studio\jbr\bin\jrunscript.exe
+C:\Program Files\Android\Android Studio\jbr\bin\jstack.exe
+C:\Program Files\Android\Android Studio\jbr\bin\jstat.exe
+C:\Program Files\Android\Android Studio\jbr\bin\jwebserver.exe
+C:\Program Files\Android\Android Studio\jbr\bin\keytool.exe
+C:\Program Files\Android\Android Studio\jbr\bin\kinit.exe
+C:\Program Files\Android\Android Studio\jbr\bin\klist.exe
+C:\Program Files\Android\Android Studio\jbr\bin\ktab.exe
+C:\Program Files\Android\Android Studio\jbr\bin\rmiregistry.exe
+C:\Program Files\Android\Android Studio\jbr\bin\serialver.exe
+C:\Program Files\Android\Android Studio\lib\pty4j\win\x86-64\cyglaunch.exe
+C:\Program Files\Android\Android Studio\lib\pty4j\win\x86-64\OpenConsole.exe
+C:\Program Files\Android\Android Studio\lib\pty4j\win\x86-64\winpty-agent.exe
+C:\Program Files\Android\Android Studio\plugins\android\resources\simpleperf\windows-x86_64\simpleperf.exe
+C:\Program Files\Android\Android Studio\plugins\android\resources\trace_processor_daemon\trace_processor_daemon.exe
+C:\Program Files\Android\Android Studio\plugins\android-ndk\resources\lldb\bin\LLDBFrontend.exe
+C:\Program Files\Android\Android Studio\plugins\android-ndk\resources\lldb\bin\llvm-symbolizer.exe
+C:\Program Files\Android\Android Studio\plugins\android-ndk\resources\lldb\bin\minidump_stackwalk.exe
+C:\Program Files\Android\Android Studio\plugins\android-ndk\resources\lldb\bin\x86_64-linux-android-c++filt.exe
+C:\Program Files\Android\Android Studio\plugins\c-clangd-plugin\bin\clang\win\x64\bin\clangd.exe
+C:\Program Files\ASUS\AacAmbientHal\AacAmbientLighting.exe
+C:\Program Files\ASUS\AacExtCard\extensionCardHal_x64.exe
+C:\Program Files\ASUS\AacExtCard\extensionCardHal_x86.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\ArmouryCrate.AppServiceBridge.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\ArmouryCrate.InstallationInformation.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\ArmouryCrate.Service.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\ArmouryCrate.Uninstaller.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\ArmouryCrate.UserSessionHelper.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\ACStorePlugin\packager.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\AC_FDSPlugin\microsoft.windows.softwarelogo.appxlauncher.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\AC_FDSPlugin\WinRTHelper.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\AuraPlugIn\DesktopCrop.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\FreeUpMemoryPlugin\AsusMemoryHelper.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\GameBoxPlugIn\LaunchHelper.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\GameBoxPlugIn\microsoft.windows.softwarelogo.appxlauncher.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\GameBoxPlugIn\RecordHandle.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\GameBoxPlugIn\ZipFileExtractor.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\GameLibraryPlugIn\GameLauncher.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\GridPlugin\Grid\ASUSGCDriverInitialClient.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\GridPlugin\Grid\AsusGCGridServiceSetup.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\MB_Home\FanProfile.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\MB_Home\SetupAsusServices.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\MB_Home\ASIO3\AsusCertService.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\MB_Home\ASIO3\InstDrv.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\MB_Home\AsusFanCtrlSvc\AsusFanControlService.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\MB_Home\AsusFanCtrlSvc\FanSetup.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\MB_Home\AsusFanCtrlSvc\setup.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\MB_Home\AsusFanCtrlSvc\hotfix\vcredist_x86.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\MB_Home\AXSP\Setup.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\MB_Home\AXSP\AXSP\atkexComSvc.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\MB_Home\AXSP\AXSP\axIns.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\MB_Home\AXSP\AXSP64\atkexComSvc_x64.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\MB_Home\AXSP\AXSP64\AxIns.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\ScenarioProfilePlugin\AsGenIcon.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\ScenarioProfilePlugin\AsOpenFile.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\ScenarioProfilePlugin\AsUserLaunch.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\UninstallToolPlugin\Armoury Crate Uninstall Tool.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\UninstallToolPlugin\dll\Uninstaller.exe
+C:\Program Files\ASUS\ARMOURY CRATE Lite Service\UserExperienceImprovementPlugin\LogHelper.exe
+C:\Program Files\ASUS\ASUS_Aac_DRAM\Aac3572DramHal_x64.exe
+C:\Program Files\ASUS\ASUS_Aac_DRAM\Aac3572DramHal_x86.exe
+C:\Program Files\ASUS\AURA lighting effect add-on x64\LM_Support.exe
+C:\Program Files\ASUS\KINGSTON_Aac_DRAM\AacKingstonDramHal_x64.exe
+C:\Program Files\ASUS\KINGSTON_Aac_DRAM\AacKingstonDramHal_x86.exe
+C:\Program Files\ASUS\ROG Live Service\AsusUpdateSetup.exe
+C:\Program Files\ASUS\ROG Live Service\FileOperator.exe
+C:\Program Files\ASUS\ROG Live Service\GetDeviceVersion.exe
+C:\Program Files\ASUS\ROG Live Service\NotificationDialog.exe
+C:\Program Files\ASUS\ROG Live Service\RLSInstallAction.exe
+C:\Program Files\ASUS\ROG Live Service\ROGLiveService.exe
+C:\Program Files\ASUS\ROG Live Service\MB\x86\checkBoardSupport.exe
+C:\Program Files\ASUS\ROG Live Service\VGA\AacVga_UserApp_x64.exe
+C:\Program Files\Blender Foundation\Blender 4.4\blender-launcher.exe
+C:\Program Files\Blender Foundation\Blender 4.4\blender.exe
+C:\Program Files\Blender Foundation\Blender 4.4\4.4\python\bin\python.exe
+C:\Program Files\Blender Foundation\Blender 4.4\4.4\python\lib\site-packages\pip\_vendor\distlib\t32.exe
+C:\Program Files\Blender Foundation\Blender 4.4\4.4\python\lib\site-packages\pip\_vendor\distlib\t64-arm.exe
+C:\Program Files\Blender Foundation\Blender 4.4\4.4\python\lib\site-packages\pip\_vendor\distlib\t64.exe
+C:\Program Files\Blender Foundation\Blender 4.4\4.4\python\lib\site-packages\pip\_vendor\distlib\w32.exe
+C:\Program Files\Blender Foundation\Blender 4.4\4.4\python\lib\site-packages\pip\_vendor\distlib\w64-arm.exe
+C:\Program Files\Blender Foundation\Blender 4.4\4.4\python\lib\site-packages\pip\_vendor\distlib\w64.exe
+C:\Program Files\Blender Foundation\Blender 4.4\4.4\python\lib\site-packages\setuptools\cli-32.exe
+C:\Program Files\Blender Foundation\Blender 4.4\4.4\python\lib\site-packages\setuptools\cli-64.exe
+C:\Program Files\Blender Foundation\Blender 4.4\4.4\python\lib\site-packages\setuptools\cli-arm64.exe
+C:\Program Files\Blender Foundation\Blender 4.4\4.4\python\lib\site-packages\setuptools\cli.exe
+C:\Program Files\Blender Foundation\Blender 4.4\4.4\python\lib\site-packages\setuptools\gui-32.exe
+C:\Program Files\Blender Foundation\Blender 4.4\4.4\python\lib\site-packages\setuptools\gui-64.exe
+C:\Program Files\Blender Foundation\Blender 4.4\4.4\python\lib\site-packages\setuptools\gui-arm64.exe
+C:\Program Files\Blender Foundation\Blender 4.4\4.4\python\lib\site-packages\setuptools\gui.exe
+C:\Program Files\Blender Foundation\Blender 4.4\4.4\python\lib\venv\scripts\nt\python.exe
+C:\Program Files\Blender Foundation\Blender 4.4\4.4\python\lib\venv\scripts\nt\pythonw.exe
+C:\Program Files\BlueStacks_nxt\7zr.exe
+C:\Program Files\BlueStacks_nxt\BlueStacksAppplayerWeb.exe
+C:\Program Files\BlueStacks_nxt\BlueStacksHelper.exe
+C:\Program Files\BlueStacks_nxt\BlueStacksUninstaller.exe
+C:\Program Files\BlueStacks_nxt\BstkSVC.exe
+C:\Program Files\BlueStacks_nxt\BstkVMMgr.exe
+C:\Program Files\BlueStacks_nxt\ffmpeg.exe
+C:\Program Files\BlueStacks_nxt\HD-Adb.exe
+C:\Program Files\BlueStacks_nxt\HD-CheckCpu.exe
+C:\Program Files\BlueStacks_nxt\HD-ComRegistrar.exe
+C:\Program Files\BlueStacks_nxt\HD-DataManager.exe
+C:\Program Files\BlueStacks_nxt\HD-DiskCompaction.exe
+C:\Program Files\BlueStacks_nxt\HD-DiskFormatCheck.exe
+C:\Program Files\BlueStacks_nxt\HD-EnableHyperV.exe
+C:\Program Files\BlueStacks_nxt\HD-ForceGPU.exe
+C:\Program Files\BlueStacks_nxt\HD-GLCheck.exe
+C:\Program Files\BlueStacks_nxt\HD-Hvutl.exe
+C:\Program Files\BlueStacks_nxt\HD-LogCollector.exe
+C:\Program Files\BlueStacks_nxt\HD-MultiInstanceManager.exe
+C:\Program Files\BlueStacks_nxt\HD-Player.exe
+C:\Program Files\Common Files\Adobe\Keyfiles\AfterEffects\23\CustomHook\win\Cinema 4D Installer.exe
+C:\Program Files\Common Files\microsoft shared\ClickToRun\appvcleaner.exe
+C:\Program Files\Common Files\microsoft shared\ClickToRun\AppVShNotify.exe
+C:\Program Files\Common Files\microsoft shared\ClickToRun\InspectorOfficeGadget.exe
+C:\Program Files\Common Files\microsoft shared\ClickToRun\IntegratedOffice.exe
+C:\Program Files\Common Files\microsoft shared\ClickToRun\logcollector.exe
+C:\Program Files\Common Files\microsoft shared\ClickToRun\MavInject32.exe
+C:\Program Files\Common Files\microsoft shared\ClickToRun\OfficeC2RClient.exe
+C:\Program Files\Common Files\microsoft shared\ClickToRun\OfficeClickToRun.exe
+C:\Program Files\Common Files\microsoft shared\ClickToRun\officesvcmgr.exe
+C:\Program Files\Common Files\microsoft shared\ink\TabTip.exe
+C:\Program Files\Common Files\microsoft shared\MSInfo\msinfo32.exe
+C:\Program Files\Common Files\microsoft shared\VSTO\10.0\VSTOInstaller.exe
+C:\Program Files\dotnet\dotnet.exe
+C:\Program Files\dotnet\shared\Microsoft.NETCore.App\6.0.16\createdump.exe
+C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\jabswitch.exe
+C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\jaccessinspector.exe
+C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\jaccesswalker.exe
+C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\jar.exe
+C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\jarsigner.exe
+C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\java.exe
+C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\javac.exe
+C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\javadoc.exe
+C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\javap.exe
+C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\javaw.exe
+C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\jcmd.exe
+C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\jconsole.exe
+C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\jdb.exe
+C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\jdeprscan.exe
+C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\jdeps.exe
+C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\jfr.exe
+C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\jhsdb.exe
+C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\jimage.exe
+C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\jinfo.exe
+C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\jlink.exe
+C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\jmap.exe
+C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\jmod.exe
+C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\jpackage.exe
+C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\jps.exe
+C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\jrunscript.exe
+C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\jshell.exe
+C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\jstack.exe
+C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\jstat.exe
+C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\jstatd.exe
+C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\keytool.exe
+C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\kinit.exe
+C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\klist.exe
+C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\ktab.exe
+C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\rmiregistry.exe
+C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\serialver.exe
+C:\Program Files\ENE\Aac_ENE RGB HAL\x86\InstDrvMS_un.exe
+C:\Program Files\Epic Games\CrosshairV2QGIkt\createdump.exe
+C:\Program Files\Epic Games\CrosshairV2QGIkt\Crosshair.exe
+C:\Program Files\Epic Games\FallGuys\crashpad_handler.exe
+C:\Program Files\Epic Games\FallGuys\EOSBootstrapper.exe
+C:\Program Files\Epic Games\FallGuys\FallGuys_client.exe
+C:\Program Files\Epic Games\FallGuys\FallGuys_client_game.exe
+C:\Program Files\Epic Games\FallGuys\RunFallGuys.exe
+C:\Program Files\Epic Games\FallGuys\start_protected_game.exe
+C:\Program Files\Epic Games\FallGuys\UnityCrashHandler64.exe
+C:\Program Files\Epic Games\FallGuys\EasyAntiCheat\EasyAntiCheat_EOS_Setup.exe
+C:\Program Files\Epic Games\FallGuys\EpicOnlineServices\EpicOnlineServicesInstaller.exe
+C:\Program Files\Epic Games\FallGuys\Redistributables\VC_redist.x64.exe
+C:\Program Files\Epic Games\FallGuys\Redistributables\VC_redist.x86.exe
+C:\Program Files\Epic Games\Fortnite\Engine\Binaries\Win64\CrashReportClient.exe
+C:\Program Files\Epic Games\Fortnite\Engine\Binaries\Win64\EpicWebHelper.exe
+C:\Program Files\Epic Games\Fortnite\Engine\Binaries\Win64\UninstallHelper-Win64-Shipping.exe
+C:\Program Files\Epic Games\Fortnite\FortniteGame\Binaries\Win64\FortniteClient-Win64-Shipping.exe
+C:\Program Files\Epic Games\Fortnite\FortniteGame\Binaries\Win64\FortniteClient-Win64-Shipping_EAC_EOS.exe
+C:\Program Files\Epic Games\Fortnite\FortniteGame\Binaries\Win64\FortniteLauncher.exe
+C:\Program Files\Epic Games\Fortnite\FortniteGame\Binaries\Win64\EasyAntiCheat\EasyAntiCheat_EOS_Setup.exe
+C:\Program Files\Git\git-bash.exe
+C:\Program Files\Git\git-cmd.exe
+C:\Program Files\Git\unins000.exe
+C:\Program Files\Git\bin\bash.exe
+C:\Program Files\Git\bin\git.exe
+C:\Program Files\Git\bin\sh.exe
+C:\Program Files\Git\cmd\git-gui.exe
+C:\Program Files\Git\cmd\git-lfs.exe
+C:\Program Files\Git\cmd\git-receive-pack.exe
+C:\Program Files\Git\cmd\git-upload-pack.exe
+C:\Program Files\Git\cmd\git.exe
+C:\Program Files\Git\cmd\gitk.exe
+C:\Program Files\Git\cmd\scalar.exe
+C:\Program Files\Git\cmd\tig.exe
+C:\Program Files\Git\mingw64\bin\adig.exe
+C:\Program Files\Git\mingw64\bin\ahost.exe
+C:\Program Files\Git\mingw64\bin\antiword.exe
+C:\Program Files\Git\mingw64\bin\blocked-file-util.exe
+C:\Program Files\Git\mingw64\bin\brotli.exe
+C:\Program Files\Git\mingw64\bin\bunzip2.exe
+C:\Program Files\Git\mingw64\bin\bzcat.exe
+C:\Program Files\Git\mingw64\bin\bzip2.exe
+C:\Program Files\Git\mingw64\bin\bzip2recover.exe
+C:\Program Files\Git\mingw64\bin\connect.exe
+C:\Program Files\Git\mingw64\bin\create-shortcut.exe
+C:\Program Files\Git\mingw64\bin\curl.exe
+C:\Program Files\Git\mingw64\bin\edit_test.exe
+C:\Program Files\Git\mingw64\bin\edit_test_dll.exe
+C:\Program Files\Git\mingw64\bin\envsubst.exe
+C:\Program Files\Git\mingw64\bin\gettext.exe
+C:\Program Files\Git\mingw64\bin\git-askpass.exe
+C:\Program Files\Git\mingw64\bin\git-askyesno.exe
+C:\Program Files\Git\mingw64\bin\git-credential-helper-selector.exe
+C:\Program Files\Git\mingw64\bin\git-credential-manager.exe
+C:\Program Files\Git\mingw64\bin\git-lfs.exe
+C:\Program Files\Git\mingw64\bin\git-receive-pack.exe
+C:\Program Files\Git\mingw64\bin\git-upload-archive.exe
+C:\Program Files\Git\mingw64\bin\git-upload-pack.exe
+C:\Program Files\Git\mingw64\bin\git.exe
+C:\Program Files\Git\mingw64\bin\lzmadec.exe
+C:\Program Files\Git\mingw64\bin\lzmainfo.exe
+C:\Program Files\Git\mingw64\bin\odt2txt.exe
+C:\Program Files\Git\mingw64\bin\openssl.exe
+C:\Program Files\Git\mingw64\bin\p11-kit.exe
+C:\Program Files\Git\mingw64\bin\pdftotext.exe
+C:\Program Files\Git\mingw64\bin\pkcs1-conv.exe
+C:\Program Files\Git\mingw64\bin\proxy-lookup.exe
+C:\Program Files\Git\mingw64\bin\psl.exe
+C:\Program Files\Git\mingw64\bin\scalar.exe
+C:\Program Files\Git\mingw64\bin\sexp-conv.exe
+C:\Program Files\Git\mingw64\bin\tclsh.exe
+C:\Program Files\Git\mingw64\bin\tclsh86.exe
+C:\Program Files\Git\mingw64\bin\trust.exe
+C:\Program Files\Git\mingw64\bin\unxz.exe
+C:\Program Files\Git\mingw64\bin\WhoUses.exe
+C:\Program Files\Git\mingw64\bin\wintoast.exe
+C:\Program Files\Git\mingw64\bin\wish.exe
+C:\Program Files\Git\mingw64\bin\wish86.exe
+C:\Program Files\Git\mingw64\bin\x86_64-w64-mingw32-agrep.exe
+C:\Program Files\Git\mingw64\bin\xmlwf.exe
+C:\Program Files\Git\mingw64\bin\xz.exe
+C:\Program Files\Git\mingw64\bin\xzcat.exe
+C:\Program Files\Git\mingw64\bin\xzdec.exe
+C:\Program Files\Git\mingw64\libexec\git-core\git-credential-wincred.exe
+C:\Program Files\Git\mingw64\libexec\git-core\git-daemon.exe
+C:\Program Files\Git\mingw64\libexec\git-core\git-http-backend.exe
+C:\Program Files\Git\mingw64\libexec\git-core\git-http-fetch.exe
+C:\Program Files\Git\mingw64\libexec\git-core\git-http-push.exe
+C:\Program Files\Git\mingw64\libexec\git-core\git-imap-send.exe
+C:\Program Files\Git\mingw64\libexec\git-core\git-remote-ftp.exe
+C:\Program Files\Git\mingw64\libexec\git-core\git-remote-ftps.exe
+C:\Program Files\Git\mingw64\libexec\git-core\git-remote-http.exe
+C:\Program Files\Git\mingw64\libexec\git-core\git-remote-https.exe
+C:\Program Files\Git\mingw64\libexec\git-core\git-sh-i18n--envsubst.exe
+C:\Program Files\Git\mingw64\libexec\git-core\git.exe
+C:\Program Files\Git\mingw64\libexec\git-core\headless-git.exe
+C:\Program Files\Git\mingw64\libexec\git-core\scalar.exe
+C:\Program Files\Git\mingw64\libexec\p11-kit\p11-kit-remote.exe
+C:\Program Files\Git\mingw64\libexec\p11-kit\p11-kit-server.exe
+C:\Program Files\Git\mingw64\share\git\compat-bash.exe
+C:\Program Files\Git\mingw64\share\git\edit-git-bash.exe
+C:\Program Files\Git\mingw64\share\git\git-wrapper.exe
+C:\Program Files\Git\usr\bin\arch.exe
+C:\Program Files\Git\usr\bin\awk.exe
+C:\Program Files\Git\usr\bin\b2sum.exe
+C:\Program Files\Git\usr\bin\base32.exe
+C:\Program Files\Git\usr\bin\base64.exe
+C:\Program Files\Git\usr\bin\basename.exe
+C:\Program Files\Git\usr\bin\basenc.exe
+C:\Program Files\Git\usr\bin\bash.exe
+C:\Program Files\Git\usr\bin\bunzip2.exe
+C:\Program Files\Git\usr\bin\bzcat.exe
+C:\Program Files\Git\usr\bin\bzip2.exe
+C:\Program Files\Git\usr\bin\bzip2recover.exe
+C:\Program Files\Git\usr\bin\captoinfo.exe
+C:\Program Files\Git\usr\bin\cat.exe
+C:\Program Files\Git\usr\bin\chattr.exe
+C:\Program Files\Git\usr\bin\chcon.exe
+C:\Program Files\Git\usr\bin\chgrp.exe
+C:\Program Files\Git\usr\bin\chmod.exe
+C:\Program Files\Git\usr\bin\chown.exe
+C:\Program Files\Git\usr\bin\chroot.exe
+C:\Program Files\Git\usr\bin\cksum.exe
+C:\Program Files\Git\usr\bin\clear.exe
+C:\Program Files\Git\usr\bin\cmp.exe
+C:\Program Files\Git\usr\bin\column.exe
+C:\Program Files\Git\usr\bin\comm.exe
+C:\Program Files\Git\usr\bin\cp.exe
+C:\Program Files\Git\usr\bin\csplit.exe
+C:\Program Files\Git\usr\bin\cut.exe
+C:\Program Files\Git\usr\bin\cygcheck.exe
+C:\Program Files\Git\usr\bin\cygpath.exe
+C:\Program Files\Git\usr\bin\cygwin-console-helper.exe
+C:\Program Files\Git\usr\bin\d2u.exe
+C:\Program Files\Git\usr\bin\dash.exe
+C:\Program Files\Git\usr\bin\date.exe
+C:\Program Files\Git\usr\bin\dd.exe
+C:\Program Files\Git\usr\bin\df.exe
+C:\Program Files\Git\usr\bin\diff.exe
+C:\Program Files\Git\usr\bin\diff3.exe
+C:\Program Files\Git\usr\bin\dir.exe
+C:\Program Files\Git\usr\bin\dircolors.exe
+C:\Program Files\Git\usr\bin\dirmngr-client.exe
+C:\Program Files\Git\usr\bin\dirmngr.exe
+C:\Program Files\Git\usr\bin\dirname.exe
+C:\Program Files\Git\usr\bin\dos2unix.exe
+C:\Program Files\Git\usr\bin\du.exe
+C:\Program Files\Git\usr\bin\dumpsexp.exe
+C:\Program Files\Git\usr\bin\echo.exe
+C:\Program Files\Git\usr\bin\env.exe
+C:\Program Files\Git\usr\bin\ex.exe
+C:\Program Files\Git\usr\bin\expand.exe
+C:\Program Files\Git\usr\bin\expr.exe
+C:\Program Files\Git\usr\bin\factor.exe
+C:\Program Files\Git\usr\bin\false.exe
+C:\Program Files\Git\usr\bin\file.exe
+C:\Program Files\Git\usr\bin\find.exe
+C:\Program Files\Git\usr\bin\fmt.exe
+C:\Program Files\Git\usr\bin\fold.exe
+C:\Program Files\Git\usr\bin\funzip.exe
+C:\Program Files\Git\usr\bin\gawk-5.0.0.exe
+C:\Program Files\Git\usr\bin\gawk.exe
+C:\Program Files\Git\usr\bin\gencat.exe
+C:\Program Files\Git\usr\bin\getconf.exe
+C:\Program Files\Git\usr\bin\getfacl.exe
+C:\Program Files\Git\usr\bin\getopt.exe
+C:\Program Files\Git\usr\bin\gkill.exe
+C:\Program Files\Git\usr\bin\gmondump.exe
+C:\Program Files\Git\usr\bin\gpg-agent.exe
+C:\Program Files\Git\usr\bin\gpg-card.exe
+C:\Program Files\Git\usr\bin\gpg-connect-agent.exe
+C:\Program Files\Git\usr\bin\gpg-error.exe
+C:\Program Files\Git\usr\bin\gpg-wks-client.exe
+C:\Program Files\Git\usr\bin\gpg-wks-server.exe
+C:\Program Files\Git\usr\bin\gpg.exe
+C:\Program Files\Git\usr\bin\gpgconf.exe
+C:\Program Files\Git\usr\bin\gpgparsemail.exe
+C:\Program Files\Git\usr\bin\gpgscm.exe
+C:\Program Files\Git\usr\bin\gpgsm.exe
+C:\Program Files\Git\usr\bin\gpgsplit.exe
+C:\Program Files\Git\usr\bin\gpgtar.exe
+C:\Program Files\Git\usr\bin\gpgv.exe
+C:\Program Files\Git\usr\bin\grep.exe
+C:\Program Files\Git\usr\bin\groups.exe
+C:\Program Files\Git\usr\bin\gzip.exe
+C:\Program Files\Git\usr\bin\head.exe
+C:\Program Files\Git\usr\bin\hmac256.exe
+C:\Program Files\Git\usr\bin\hostid.exe
+C:\Program Files\Git\usr\bin\hostname.exe
+C:\Program Files\Git\usr\bin\iconv.exe
+C:\Program Files\Git\usr\bin\id.exe
+C:\Program Files\Git\usr\bin\infocmp.exe
+C:\Program Files\Git\usr\bin\infotocap.exe
+C:\Program Files\Git\usr\bin\install.exe
+C:\Program Files\Git\usr\bin\join.exe
+C:\Program Files\Git\usr\bin\kbxutil.exe
+C:\Program Files\Git\usr\bin\kill.exe
+C:\Program Files\Git\usr\bin\ldd.exe
+C:\Program Files\Git\usr\bin\ldh.exe
+C:\Program Files\Git\usr\bin\less.exe
+C:\Program Files\Git\usr\bin\lessecho.exe
+C:\Program Files\Git\usr\bin\lesskey.exe
+C:\Program Files\Git\usr\bin\link.exe
+C:\Program Files\Git\usr\bin\ln.exe
+C:\Program Files\Git\usr\bin\locale.exe
+C:\Program Files\Git\usr\bin\locate.exe
+C:\Program Files\Git\usr\bin\logname.exe
+C:\Program Files\Git\usr\bin\ls.exe
+C:\Program Files\Git\usr\bin\lsattr.exe
+C:\Program Files\Git\usr\bin\mac2unix.exe
+C:\Program Files\Git\usr\bin\md5sum.exe
+C:\Program Files\Git\usr\bin\minidumper.exe
+C:\Program Files\Git\usr\bin\mintty.exe
+C:\Program Files\Git\usr\bin\mkdir.exe
+C:\Program Files\Git\usr\bin\mkfifo.exe
+C:\Program Files\Git\usr\bin\mkgroup.exe
+C:\Program Files\Git\usr\bin\mknod.exe
+C:\Program Files\Git\usr\bin\mkpasswd.exe
+C:\Program Files\Git\usr\bin\mktemp.exe
+C:\Program Files\Git\usr\bin\mount.exe
+C:\Program Files\Git\usr\bin\mpicalc.exe
+C:\Program Files\Git\usr\bin\mv.exe
+C:\Program Files\Git\usr\bin\nano.exe
+C:\Program Files\Git\usr\bin\nettle-hash.exe
+C:\Program Files\Git\usr\bin\nettle-lfib-stream.exe
+C:\Program Files\Git\usr\bin\nettle-pbkdf2.exe
+C:\Program Files\Git\usr\bin\newgrp.exe
+C:\Program Files\Git\usr\bin\nice.exe
+C:\Program Files\Git\usr\bin\nl.exe
+C:\Program Files\Git\usr\bin\nohup.exe
+C:\Program Files\Git\usr\bin\nproc.exe
+C:\Program Files\Git\usr\bin\numfmt.exe
+C:\Program Files\Git\usr\bin\od.exe
+C:\Program Files\Git\usr\bin\openssl.exe
+C:\Program Files\Git\usr\bin\p11-kit.exe
+C:\Program Files\Git\usr\bin\passwd.exe
+C:\Program Files\Git\usr\bin\paste.exe
+C:\Program Files\Git\usr\bin\patch.exe
+C:\Program Files\Git\usr\bin\pathchk.exe
+C:\Program Files\Git\usr\bin\perl.exe
+C:\Program Files\Git\usr\bin\perl5.38.2.exe
+C:\Program Files\Git\usr\bin\pinentry-w32.exe
+C:\Program Files\Git\usr\bin\pinentry.exe
+C:\Program Files\Git\usr\bin\pinky.exe
+C:\Program Files\Git\usr\bin\pkcs1-conv.exe
+C:\Program Files\Git\usr\bin\pldd.exe
+C:\Program Files\Git\usr\bin\pluginviewer.exe
+C:\Program Files\Git\usr\bin\pr.exe
+C:\Program Files\Git\usr\bin\printenv.exe
+C:\Program Files\Git\usr\bin\printf.exe
+C:\Program Files\Git\usr\bin\profiler.exe
+C:\Program Files\Git\usr\bin\ps.exe
+C:\Program Files\Git\usr\bin\psl.exe
+C:\Program Files\Git\usr\bin\ptx.exe
+C:\Program Files\Git\usr\bin\pwd.exe
+C:\Program Files\Git\usr\bin\readlink.exe
+C:\Program Files\Git\usr\bin\realpath.exe
+C:\Program Files\Git\usr\bin\rebase.exe
+C:\Program Files\Git\usr\bin\regtool.exe
+C:\Program Files\Git\usr\bin\reset.exe
+C:\Program Files\Git\usr\bin\rm.exe
+C:\Program Files\Git\usr\bin\rmdir.exe
+C:\Program Files\Git\usr\bin\rnano.exe
+C:\Program Files\Git\usr\bin\runcon.exe
+C:\Program Files\Git\usr\bin\rview.exe
+C:\Program Files\Git\usr\bin\rvim.exe
+C:\Program Files\Git\usr\bin\scp.exe
+C:\Program Files\Git\usr\bin\sdiff.exe
+C:\Program Files\Git\usr\bin\sed.exe
+C:\Program Files\Git\usr\bin\seq.exe
+C:\Program Files\Git\usr\bin\setfacl.exe
+C:\Program Files\Git\usr\bin\setmetamode.exe
+C:\Program Files\Git\usr\bin\sexp-conv.exe
+C:\Program Files\Git\usr\bin\sftp.exe
+C:\Program Files\Git\usr\bin\sh.exe
+C:\Program Files\Git\usr\bin\sha1sum.exe
+C:\Program Files\Git\usr\bin\sha224sum.exe
+C:\Program Files\Git\usr\bin\sha256sum.exe
+C:\Program Files\Git\usr\bin\sha384sum.exe
+C:\Program Files\Git\usr\bin\sha512sum.exe
+C:\Program Files\Git\usr\bin\shred.exe
+C:\Program Files\Git\usr\bin\shuf.exe
+C:\Program Files\Git\usr\bin\sleep.exe
+C:\Program Files\Git\usr\bin\sort.exe
+C:\Program Files\Git\usr\bin\split.exe
+C:\Program Files\Git\usr\bin\ssh-add.exe
+C:\Program Files\Git\usr\bin\ssh-agent.exe
+C:\Program Files\Git\usr\bin\ssh-keygen.exe
+C:\Program Files\Git\usr\bin\ssh-keyscan.exe
+C:\Program Files\Git\usr\bin\ssh-pageant.exe
+C:\Program Files\Git\usr\bin\ssh.exe
+C:\Program Files\Git\usr\bin\ssp.exe
+C:\Program Files\Git\usr\bin\stat.exe
+C:\Program Files\Git\usr\bin\stdbuf.exe
+C:\Program Files\Git\usr\bin\strace.exe
+C:\Program Files\Git\usr\bin\stty.exe
+C:\Program Files\Git\usr\bin\sum.exe
+C:\Program Files\Git\usr\bin\sync.exe
+C:\Program Files\Git\usr\bin\tabs.exe
+C:\Program Files\Git\usr\bin\tac.exe
+C:\Program Files\Git\usr\bin\tail.exe
+C:\Program Files\Git\usr\bin\tar.exe
+C:\Program Files\Git\usr\bin\tee.exe
+C:\Program Files\Git\usr\bin\test.exe
+C:\Program Files\Git\usr\bin\tic.exe
+C:\Program Files\Git\usr\bin\tig.exe
+C:\Program Files\Git\usr\bin\timeout.exe
+C:\Program Files\Git\usr\bin\toe.exe
+C:\Program Files\Git\usr\bin\touch.exe
+C:\Program Files\Git\usr\bin\tput.exe
+C:\Program Files\Git\usr\bin\tr.exe
+C:\Program Files\Git\usr\bin\true.exe
+C:\Program Files\Git\usr\bin\truncate.exe
+C:\Program Files\Git\usr\bin\trust.exe
+C:\Program Files\Git\usr\bin\tset.exe
+C:\Program Files\Git\usr\bin\tsort.exe
+C:\Program Files\Git\usr\bin\tty.exe
+C:\Program Files\Git\usr\bin\tzset.exe
+C:\Program Files\Git\usr\bin\u2d.exe
+C:\Program Files\Git\usr\bin\umount.exe
+C:\Program Files\Git\usr\bin\uname.exe
+C:\Program Files\Git\usr\bin\unexpand.exe
+C:\Program Files\Git\usr\bin\uniq.exe
+C:\Program Files\Git\usr\bin\unix2dos.exe
+C:\Program Files\Git\usr\bin\unix2mac.exe
+C:\Program Files\Git\usr\bin\unlink.exe
+C:\Program Files\Git\usr\bin\unzip.exe
+C:\Program Files\Git\usr\bin\unzipsfx.exe
+C:\Program Files\Git\usr\bin\users.exe
+C:\Program Files\Git\usr\bin\vdir.exe
+C:\Program Files\Git\usr\bin\view.exe
+C:\Program Files\Git\usr\bin\vim.exe
+C:\Program Files\Git\usr\bin\vimdiff.exe
+C:\Program Files\Git\usr\bin\watchgnupg.exe
+C:\Program Files\Git\usr\bin\wc.exe
+C:\Program Files\Git\usr\bin\which.exe
+C:\Program Files\Git\usr\bin\who.exe
+C:\Program Files\Git\usr\bin\whoami.exe
+C:\Program Files\Git\usr\bin\winpty-agent.exe
+C:\Program Files\Git\usr\bin\winpty-debugserver.exe
+C:\Program Files\Git\usr\bin\winpty.exe
+C:\Program Files\Git\usr\bin\xargs.exe
+C:\Program Files\Git\usr\bin\xxd.exe
+C:\Program Files\Git\usr\bin\yat2m.exe
+C:\Program Files\Git\usr\bin\yes.exe
+C:\Program Files\Git\usr\bin\zipinfo.exe
+C:\Program Files\Git\usr\bin\[.exe
+C:\Program Files\Git\usr\lib\awk\grcat.exe
+C:\Program Files\Git\usr\lib\awk\pwcat.exe
+C:\Program Files\Git\usr\lib\gnupg\gpg-auth.exe
+C:\Program Files\Git\usr\lib\gnupg\gpg-check-pattern.exe
+C:\Program Files\Git\usr\lib\gnupg\gpg-pair-tool.exe
+C:\Program Files\Git\usr\lib\gnupg\gpg-preset-passphrase.exe
+C:\Program Files\Git\usr\lib\gnupg\gpg-protect-tool.exe
+C:\Program Files\Git\usr\lib\gnupg\keyboxd.exe
+C:\Program Files\Git\usr\lib\gnupg\scdaemon.exe
+C:\Program Files\Git\usr\lib\ssh\sftp-server.exe
+C:\Program Files\Git\usr\lib\ssh\ssh-keysign.exe
+C:\Program Files\Git\usr\lib\ssh\ssh-pkcs11-helper.exe
+C:\Program Files\Git\usr\lib\ssh\ssh-sk-helper.exe
+C:\Program Files\Git\usr\lib\tar\rmt.exe
+C:\Program Files\Git\usr\libexec\frcode.exe
+C:\Program Files\Git\usr\libexec\getprocaddr32.exe
+C:\Program Files\Git\usr\libexec\getprocaddr64.exe
+C:\Program Files\Git\usr\libexec\p11-kit\p11-kit-remote.exe
+C:\Program Files\Git\usr\libexec\p11-kit\p11-kit-server.exe
+C:\Program Files\Google\Chrome\Application\chrome.exe
+C:\Program Files\Google\Chrome\Application\chrome_proxy.exe
+C:\Program Files\Google\Chrome\Application\145.0.7632.117\chrome_pwa_launcher.exe
+C:\Program Files\Google\Chrome\Application\145.0.7632.117\elevated_tracing_service.exe
+C:\Program Files\Google\Chrome\Application\145.0.7632.117\elevation_service.exe
+C:\Program Files\Google\Chrome\Application\145.0.7632.117\notification_helper.exe
+C:\Program Files\Google\Chrome\Application\145.0.7632.117\os_update_handler.exe
+C:\Program Files\Google\Chrome\Application\145.0.7632.117\Installer\chrmstp.exe
+C:\Program Files\Google\Chrome\Application\145.0.7632.117\Installer\setup.exe
+C:\Program Files\Google\Chrome\Application\PlatformExperienceHelper\platform_experience_helper.exe
+C:\Program Files\Internet Explorer\ExtExport.exe
+C:\Program Files\Internet Explorer\iediagcmd.exe
+C:\Program Files\Internet Explorer\ieinstal.exe
+C:\Program Files\Internet Explorer\ielowutil.exe
+C:\Program Files\Internet Explorer\iexplore.exe
+C:\Program Files\Java\jre-1.8\bin\jabswitch.exe
+C:\Program Files\Java\jre-1.8\bin\java-rmi.exe
+C:\Program Files\Java\jre-1.8\bin\java.exe
+C:\Program Files\Java\jre-1.8\bin\javacpl.exe
+C:\Program Files\Java\jre-1.8\bin\javaw.exe
+C:\Program Files\Java\jre-1.8\bin\javaws.exe
+C:\Program Files\Java\jre-1.8\bin\jjs.exe
+C:\Program Files\Java\jre-1.8\bin\jp2launcher.exe
+C:\Program Files\Java\jre-1.8\bin\keytool.exe
+C:\Program Files\Java\jre-1.8\bin\kinit.exe
+C:\Program Files\Java\jre-1.8\bin\klist.exe
+C:\Program Files\Java\jre-1.8\bin\ktab.exe
+C:\Program Files\Java\jre-1.8\bin\orbd.exe
+C:\Program Files\Java\jre-1.8\bin\pack200.exe
+C:\Program Files\Java\jre-1.8\bin\policytool.exe
+C:\Program Files\Java\jre-1.8\bin\rmid.exe
+C:\Program Files\Java\jre-1.8\bin\rmiregistry.exe
+C:\Program Files\Java\jre-1.8\bin\servertool.exe
+C:\Program Files\Java\jre-1.8\bin\ssvagent.exe
+C:\Program Files\Java\jre-1.8\bin\tnameserv.exe
+C:\Program Files\Java\jre-1.8\bin\unpack200.exe
+C:\Program Files\Maxon Cinema 4D 2023\c4dpy.exe
+C:\Program Files\Maxon Cinema 4D 2023\Cinema 4D Team Render Client.exe
+C:\Program Files\Maxon Cinema 4D 2023\Cinema 4D Team Render Server.exe
+C:\Program Files\Maxon Cinema 4D 2023\Cinema 4D.exe
+C:\Program Files\Maxon Cinema 4D 2023\Cineware.exe
+C:\Program Files\Maxon Cinema 4D 2023\Commandline.exe
+C:\Program Files\Maxon Cinema 4D 2023\uninstall.exe
+C:\Program Files\Maxon Cinema 4D 2023\resource\modules\objects\allplan_start.exe
+C:\Program Files\Microsoft GameInput\x64\GameInputRawInputProxy.exe
+C:\Program Files\Microsoft GameInput\x64\GameInputRedistService.exe
+C:\Program Files\Microsoft Office\root\Client\AppVDllSurrogate.exe
+C:\Program Files\Microsoft Office\root\Client\AppVDllSurrogate32.exe
+C:\Program Files\Microsoft Office\root\Client\AppVDllSurrogate64.exe
+C:\Program Files\Microsoft Office\root\Client\AppVLP.exe
+C:\Program Files\Microsoft Office\root\Integration\Integrator.exe
+C:\Program Files\Microsoft Office\root\Integration\Addons\vc_redist.x64.exe
+C:\Program Files\Microsoft Office\root\Integration\Addons\vc_redist.x86.exe
+C:\Program Files\Microsoft Office\root\Office16\excelcnv.exe
+C:\Program Files\Microsoft Office\root\Office16\misc.exe
+C:\Program Files\Microsoft Office\root\Office16\msoadfsb.exe
+C:\Program Files\Microsoft Office\root\Office16\msoasb.exe
+C:\Program Files\Microsoft Office\root\Office16\officeappguardwin32.exe
+C:\Program Files\Microsoft Office\root\Office16\OfficeScrBroker.exe
+C:\Program Files\Microsoft Office\root\Office16\OfficeScrSanBroker.exe
+C:\Program Files\Microsoft Office\root\Office16\PerfBoost.exe
+C:\Program Files\Microsoft Office\root\Office16\protocolhandler.exe
+C:\Program Files\Microsoft Office\root\Office16\SDXHelper.exe
+C:\Program Files\Microsoft Office\root\Office16\SDXHelperBgt.exe
+C:\Program Files\Microsoft Office\root\Office16\Wordconv.exe
+C:\Program Files\Microsoft Office\root\Office16\ADDINS\Microsoft Power Query for Excel Integrated\bin\Microsoft.Mashup.Container.Loader.exe
+C:\Program Files\Microsoft Office\root\Office16\ADDINS\Microsoft Power Query for Excel Integrated\bin\Microsoft.Mashup.Container.NetFX45.exe
+C:\Program Files\Microsoft Office\root\Office16\WritingAssistant\WritingAssistant.exe
+C:\Program Files\Microsoft Office\root\vfs\ProgramFilesCommonX64\Microsoft Shared\Office16\model3dtranscoderwin32.exe
+C:\Program Files\Microsoft Office\root\vfs\ProgramFilesCommonX64\Microsoft Shared\Office16\OLicenseHeartbeat.exe
+C:\Program Files\Microsoft Office\root\vfs\ProgramFilesCommonX64\Microsoft Shared\Office16\operfmon.exe
+C:\Program Files\Microsoft Office\root\vfs\ProgramFilesCommonX64\Microsoft Shared\Office16\opushutil.exe
+C:\Program Files\Microsoft Office\root\vfs\ProgramFilesCommonX64\Microsoft Shared\Office16\ActionsServer\ActionsServer.exe
+C:\Program Files\Microsoft Office\root\vfs\ProgramFilesCommonX64\Microsoft Shared\Office16\AI\ai.exe
+C:\Program Files\Microsoft Office\root\vfs\ProgramFilesCommonX64\Microsoft Shared\Office16\AI\aimgr.exe
+C:\Program Files\Microsoft Office\root\vfs\ProgramFilesCommonX64\Microsoft Shared\Office16\AI\SDK\RestartAgent.exe
+C:\Program Files\Microsoft Office\root\vfs\ProgramFilesCommonX64\Microsoft Shared\Smart Tag\SmartTagInstall.exe
+C:\Program Files\Microsoft Office\root\vfs\ProgramFilesCommonX86\Microsoft Shared\EQUATION\eqnedt32.exe
+C:\Program Files\Microsoft Office\root\vfs\ProgramFilesCommonX86\Microsoft Shared\Office16\AI\ai.exe
+C:\Program Files\Microsoft Office\root\vfs\ProgramFilesCommonX86\Microsoft Shared\Office16\AI\aimgr.exe
+C:\Program Files\Microsoft Office\root\vfs\ProgramFilesX64\Microsoft Analysis Services\AS OLEDB\140\SQLDumper.exe
+C:\Program Files\Microsoft Office\root\vfs\ProgramFilesX86\Microsoft Analysis Services\AS OLEDB\140\SQLDumper.exe
+C:\Program Files\Microsoft Office\root\vfs\ProgramFilesX86\Microsoft Office\Office16\AppSharingHookController.exe
+C:\Program Files\Microsoft Office\root\vfs\Windows\Installer\{90160000-000F-0000-1000-0000000FF1CE}\accicons.exe
+C:\Program Files\Microsoft Office\root\vfs\Windows\Installer\{90160000-000F-0000-1000-0000000FF1CE}\dbcicons.exe
+C:\Program Files\Microsoft Office\root\vfs\Windows\Installer\{90160000-000F-0000-1000-0000000FF1CE}\grv_icons.exe
+C:\Program Files\Microsoft Office\root\vfs\Windows\Installer\{90160000-000F-0000-1000-0000000FF1CE}\joticon.exe
+C:\Program Files\Microsoft Office\root\vfs\Windows\Installer\{90160000-000F-0000-1000-0000000FF1CE}\lyncicon.exe
+C:\Program Files\Microsoft Office\root\vfs\Windows\Installer\{90160000-000F-0000-1000-0000000FF1CE}\misc.exe
+C:\Program Files\Microsoft Office\root\vfs\Windows\Installer\{90160000-000F-0000-1000-0000000FF1CE}\osmclienticon.exe
+C:\Program Files\Microsoft Office\root\vfs\Windows\Installer\{90160000-000F-0000-1000-0000000FF1CE}\outicon.exe
+C:\Program Files\Microsoft Office\root\vfs\Windows\Installer\{90160000-000F-0000-1000-0000000FF1CE}\pj11icon.exe
+C:\Program Files\Microsoft Office\root\vfs\Windows\Installer\{90160000-000F-0000-1000-0000000FF1CE}\pptico.exe
+C:\Program Files\Microsoft Office\root\vfs\Windows\Installer\{90160000-000F-0000-1000-0000000FF1CE}\pubs.exe
+C:\Program Files\Microsoft Office\root\vfs\Windows\Installer\{90160000-000F-0000-1000-0000000FF1CE}\sscicons.exe
+C:\Program Files\Microsoft Office\root\vfs\Windows\Installer\{90160000-000F-0000-1000-0000000FF1CE}\visicon.exe
+C:\Program Files\Microsoft Office\root\vfs\Windows\Installer\{90160000-000F-0000-1000-0000000FF1CE}\wordicon.exe
+C:\Program Files\Microsoft Office\root\vfs\Windows\Installer\{90160000-000F-0000-1000-0000000FF1CE}\xlicons.exe
+C:\Program Files\Microsoft Office\root\vfs\Windows\Installer\{90160000-001F-0409-1000-0000000FF1CE}\misc.exe
+C:\Program Files\Microsoft Office\root\vfs\Windows\Installer\{90160000-001F-040C-1000-0000000FF1CE}\misc.exe
+C:\Program Files\Microsoft Office\root\vfs\Windows\Installer\{90160000-001F-0C0A-1000-0000000FF1CE}\misc.exe
+C:\Program Files\Microsoft Office\root\vfs\Windows\Installer\{90160000-006E-0409-1000-0000000FF1CE}\misc.exe
+C:\Program Files\Microsoft Office\Updates\Download\PackageFiles\69D58254-8F3E-4C7B-B78C-9203E2F6AAA5\root\Integration\Addons\vc_redist.x64.exe
+C:\Program Files\Microsoft Office\Updates\Download\PackageFiles\69D58254-8F3E-4C7B-B78C-9203E2F6AAA5\root\Integration\Addons\vc_redist.x86.exe
+C:\Program Files\Microsoft Office\Updates\Download\PackageFiles\69D58254-8F3E-4C7B-B78C-9203E2F6AAA5\root\vfs\ProgramFilesCommonX64\Microsoft Shared\OFFICE16\AI\ai.exe
+C:\Program Files\Microsoft Office\Updates\Download\PackageFiles\69D58254-8F3E-4C7B-B78C-9203E2F6AAA5\root\vfs\ProgramFilesCommonX64\Microsoft Shared\OFFICE16\AI\aimgr.exe
+C:\Program Files\Microsoft Office\Updates\Download\PackageFiles\69D58254-8F3E-4C7B-B78C-9203E2F6AAA5\root\vfs\ProgramFilesCommonX64\Microsoft Shared\OFFICE16\AI\SDK\RestartAgent.exe
+C:\Program Files\Microsoft Office\Updates\Download\PackageFiles\69D58254-8F3E-4C7B-B78C-9203E2F6AAA5\root\vfs\ProgramFilesCommonX86\Microsoft Shared\OFFICE16\AI\ai.exe
+C:\Program Files\Microsoft Office\Updates\Download\PackageFiles\69D58254-8F3E-4C7B-B78C-9203E2F6AAA5\root\vfs\ProgramFilesCommonX86\Microsoft Shared\OFFICE16\AI\aimgr.exe
+C:\Program Files\Microsoft Office\Updates\Download\PackageFiles\69D58254-8F3E-4C7B-B78C-9203E2F6AAA5\root\vfs\ProgramFilesX64\Microsoft Analysis Services\AS OLEDB\140\SQLDumper.exe
+C:\Program Files\Microsoft Office\Updates\Download\PackageFiles\69D58254-8F3E-4C7B-B78C-9203E2F6AAA5\root\vfs\ProgramFilesX86\Microsoft Analysis Services\AS OLEDB\140\SQLDumper.exe
+C:\Program Files\Microsoft Office 15\ClientX64\IntegratedOffice.exe
+C:\Program Files\Microsoft Office 15\ClientX64\OfficeClickToRun.exe
+C:\Program Files\Microsoft OneDrive\OneDrive.App.exe
+C:\Program Files\Microsoft OneDrive\OneDrive.exe
+C:\Program Files\Microsoft OneDrive\OneDriveStandaloneUpdater.exe
+C:\Program Files\Microsoft OneDrive\26.022.0203.0006\FileCoAuth.exe
+C:\Program Files\Microsoft OneDrive\26.022.0203.0006\FileSyncConfig.exe
+C:\Program Files\Microsoft OneDrive\26.022.0203.0006\FileSyncHelper.exe
+C:\Program Files\Microsoft OneDrive\26.022.0203.0006\Microsoft.SharePoint.NativeMessagingClient.exe
+C:\Program Files\Microsoft OneDrive\26.022.0203.0006\OneDrive.Sync.Service.exe
+C:\Program Files\Microsoft OneDrive\26.022.0203.0006\OneDriveActionHelper.exe
+C:\Program Files\Microsoft OneDrive\26.022.0203.0006\OneDriveFileLauncher.exe
+C:\Program Files\Microsoft OneDrive\26.022.0203.0006\OneDriveLauncher.exe
+C:\Program Files\Microsoft OneDrive\26.022.0203.0006\OneDrivePatcher.exe
+C:\Program Files\Microsoft OneDrive\26.022.0203.0006\OneDriveSetup.exe
+C:\Program Files\Microsoft OneDrive\26.022.0203.0006\OneDriveUpdaterService.exe
+C:\Program Files\Microsoft OneDrive\Update\OneDriveSetup.exe
+C:\Program Files\Microsoft Update Health Tools\expediteupdater.exe
+C:\Program Files\Microsoft Update Health Tools\uhssvc.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\DDConfigCA.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\devenv.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Microsoft.VisualStudio.Extensibility.Finalizer.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Microsoft.VisualStudio.Web.Host.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\mspdbsrv.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\MSTest.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\MSTest64.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\PerfWatson2.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Publicize.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\QTAgent.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\QTAgent32.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\QTAgent32_35.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\QTAgent32_40.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\QTAgent_35.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\QTAgent_40.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\QTDCAgent.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\QTDCAgent32.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\StorePID.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\symsrvhost.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\T4VSHostProcess.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\TextTransform.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\TextTransformCore.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\UserControlTestContainer.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\vb7to8.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\VcxprojReader.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\VsDebugWERHelper.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\VSFinalizer.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\VsGa.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\VSHiveStub.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\vshost-clr2.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\vshost.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\vshost32-clr2.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\vshost32.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\VSInitializer.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\VSIXInstaller.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\VSLaunchBrowser.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\vsn.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\VsRegEdit.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\VSWebHandler.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\VSWebLauncher.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmcldeps.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cpack.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\ctest.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\Ninja\ninja.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\JSDiagnostics\Debugger\JavaScriptDebugAdapterBridge.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\NuGet\NuGet.Build.Tasks.Console.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\NuGet\Plugins\CredentialProvider.Microsoft\CredentialProvider.Microsoft.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\BuildNotificationApp.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\EndTask.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\TF.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\TFSBuild.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\TfsDeleteProject.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\TFSSecurity.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\vsDiffMerge.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\witadmin.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\cmd\git-receive-pack.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\cmd\git-upload-pack.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\cmd\git.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\cmd\scalar.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\cmd\tig.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\mingw64\bin\blocked-file-util.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\mingw64\bin\brotli.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\mingw64\bin\git-askpass.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\mingw64\bin\git-askyesno.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\mingw64\bin\git-credential-helper-selector.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\mingw64\bin\git-credential-manager.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\mingw64\bin\git-credential-wincred.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\mingw64\bin\git-http-fetch.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\mingw64\bin\git-http-push.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\mingw64\bin\git-receive-pack.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\mingw64\bin\git-remote-http.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\mingw64\bin\git-remote-https.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\mingw64\bin\git-sh-i18n--envsubst.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\mingw64\bin\git-upload-pack.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\mingw64\bin\git.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\mingw64\bin\headless-git.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\mingw64\bin\proxy-lookup.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\mingw64\bin\psl.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\mingw64\bin\scalar.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\mingw64\share\git\edit-git-bash.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\mingw64\share\git\git-wrapper.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\awk.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\b2sum.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\basename.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\basenc.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\cat.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\chattr.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\cmp.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\comm.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\cp.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\cut.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\cygwin-console-helper.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\dash.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\date.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\diff.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\diff3.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\dirname.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\echo.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\env.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\expr.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\false.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\find.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\gencat.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\getfacl.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\getopt.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\gmondump.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\grep.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\head.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\ls.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\lsattr.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\mkdir.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\mktemp.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\mv.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\pathchk.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\printf.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\profiler.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\pwd.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\readlink.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\rebase.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\rm.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\rmdir.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\sdiff.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\sed.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\sh.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\sort.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\ssh-add.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\ssh-agent.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\ssh.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\tail.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\test.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\touch.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\tr.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\true.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\uname.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\uniq.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\wc.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\bin\xargs.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\lib\ssh\ssh-keysign.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\lib\ssh\ssh-pkcs11-helper.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\lib\ssh\ssh-sk-helper.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\libexec\getprocaddr32.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Git\usr\libexec\getprocaddr64.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\Terminal\ServiceHub\winpty-agent.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\Terminal\ServiceHub\os64\OpenConsole.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TestWindow\vstest.console.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TestWindow\RemoteAgent\TestWindowRemoteAgent.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TestWindow\VsTest\Extensions\dump\DumpMinitool.arm64.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TestWindow\VsTest\Extensions\dump\DumpMinitool.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TestWindow\VsTest\Extensions\dump\DumpMinitool.x86.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TestWindow\VsTest\TestHostNetFramework\datacollector.arm64.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TestWindow\VsTest\TestHostNetFramework\datacollector.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TestWindow\VsTest\TestHostNetFramework\testhost.arm64.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TestWindow\VsTest\TestHostNetFramework\testhost.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TestWindow\VsTest\TestHostNetFramework\testhost.net47.arm64.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TestWindow\VsTest\TestHostNetFramework\testhost.net47.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TestWindow\VsTest\TestHostNetFramework\testhost.net47.x86.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TestWindow\VsTest\TestHostNetFramework\testhost.net471.arm64.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TestWindow\VsTest\TestHostNetFramework\testhost.net471.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TestWindow\VsTest\TestHostNetFramework\testhost.net471.x86.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TestWindow\VsTest\TestHostNetFramework\testhost.net472.arm64.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TestWindow\VsTest\TestHostNetFramework\testhost.net472.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TestWindow\VsTest\TestHostNetFramework\testhost.net472.x86.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TestWindow\VsTest\TestHostNetFramework\testhost.net48.arm64.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TestWindow\VsTest\TestHostNetFramework\testhost.net48.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TestWindow\VsTest\TestHostNetFramework\testhost.net48.x86.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TestWindow\VsTest\TestHostNetFramework\testhost.x86.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\VBCSharp\LanguageServices\BuildHost-net472\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\VBCSharp\LanguageServices\InteractiveHost\Core\InteractiveHost64.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\VBCSharp\LanguageServices\InteractiveHost\Desktop\InteractiveHost32.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\VBCSharp\LanguageServices\InteractiveHost\Desktop\InteractiveHost64.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Platform\Debugger\VsDebugConsole.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\Microsoft\Copilot\service\dist\copilot-language-server.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\Microsoft\Graphics\Debugger\EnableGraphicsTools.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\Microsoft\Graphics\Debugger\VsGraphicsDesktopEngine.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\Microsoft\LiveShare\Agent\createdump.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\Microsoft\LiveShare\Agent\vsls-agent.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\Microsoft\LiveShare\Agent\winpty-agent.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\Microsoft\LiveShare\Agent\winpty-debugserver.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\Microsoft\VsGraphics\vsgraphics.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\Microsoft\Web Tools\Languages\Microsoft.WebTools.Languages.LanguageServer.Host.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\Microsoft\Web Tools\ProjectSystem\VSIISExeLauncher.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\TestPlatform\datacollector.arm64.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\TestPlatform\datacollector.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\TestPlatform\QTAgent.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\TestPlatform\QTAgent32.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\TestPlatform\QTAgent32_35.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\TestPlatform\QTAgent32_40.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\TestPlatform\QTAgent_35.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\TestPlatform\QTAgent_40.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\TestPlatform\QTDCAgent.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\TestPlatform\QTDCAgent32.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\TestPlatform\SettingsMigrator.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\TestPlatform\testhost.arm64.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\TestPlatform\testhost.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\TestPlatform\testhost.net47.arm64.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\TestPlatform\testhost.net47.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\TestPlatform\testhost.net47.x86.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\TestPlatform\testhost.net471.arm64.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\TestPlatform\testhost.net471.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\TestPlatform\testhost.net471.x86.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\TestPlatform\testhost.net472.arm64.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\TestPlatform\testhost.net472.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\TestPlatform\testhost.net472.x86.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\TestPlatform\testhost.net48.arm64.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\TestPlatform\testhost.net48.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\TestPlatform\testhost.net48.x86.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\TestPlatform\testhost.x86.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\TestPlatform\vstest.console.arm64.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\TestPlatform\vstest.console.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\TestPlatform\Extensions\VideoRecorder\VSTestVideoRecorder.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\PrivateAssemblies\CheckHyperVHost.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Remote Debugger\Appx\AppxDebugSysTray.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Remote Debugger\x64\msvsmon.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Remote Debugger\x64\VsDebugLaunchNotify.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Remote Debugger\x64\VsDebugWERHelper.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Remote Debugger\x64\VsGraphicsRemoteEngine.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Remote Debugger\x86\msvsmon.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Remote Debugger\x86\VsDebugLaunchNotify.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Remote Debugger\x86\VsDebugWERHelper.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Remote Debugger\x86\VsGraphicsRemoteEngine.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\VC\Linux\bin\ConnectionManagerExe\ConnectionManager.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\VC\vcpackages\isense_model_extractor.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\VC\vcpackages\vcpkgsrv.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\VC\vcpackages\x86\isense_model_extractor.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\VC\vcpackages\x86\vcpkgsrv.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Xml\Microsoft.XslDebugger.Host.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\Packages\Debugger\VsDebugLaunchNotify.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\ServiceHub\Controller\Microsoft.ServiceHub.Controller.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\ServiceHub\Hosts\ServiceHub.Host.AnyCPU\ServiceHub.Host.AnyCPU.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\ServiceHub\Hosts\ServiceHub.Host.AnyCPU\ServiceHub.LiveUnitTesting.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\ServiceHub\Hosts\ServiceHub.Host.AnyCPU\ServiceHub.RoslynCodeAnalysisService.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\ServiceHub\Hosts\ServiceHub.Host.AnyCPU\ServiceHub.RoslynCodeAnalysisServiceS.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\ServiceHub\Hosts\ServiceHub.Host.AnyCPU\ServiceHub.SettingsHost.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\ServiceHub\Hosts\ServiceHub.Host.AnyCPU\ServiceHub.TestWindowStoreHost.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\ServiceHub\Hosts\ServiceHub.Host.AnyCPU\ServiceHub.ThreadedWaitDialog.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\ServiceHub\Hosts\ServiceHub.Host.AnyCPU\ServiceHub.VSDetouredHost.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\ServiceHub\Hosts\ServiceHub.Host.dotnet.x64\ServiceHub.DataWarehouseHost.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\ServiceHub\Hosts\ServiceHub.Host.dotnet.x64\ServiceHub.Host.dotnet.x64.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\ServiceHub\Hosts\ServiceHub.Host.dotnet.x64\ServiceHub.IdentityHost.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\ServiceHub\Hosts\ServiceHub.Host.dotnet.x64\ServiceHub.IndexingService.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\ServiceHub\Hosts\ServiceHub.Host.dotnet.x64\ServiceHub.LiveUnitTesting.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\ServiceHub\Hosts\ServiceHub.Host.dotnet.x64\ServiceHub.LiveUnitTesting.RemoteSyncManager.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\ServiceHub\Hosts\ServiceHub.Host.dotnet.x64\ServiceHub.RoslynCodeAnalysisService.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\ServiceHub\Hosts\ServiceHub.Host.dotnet.x64\ServiceHub.RoslynCodeAnalysisServiceS.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\ServiceHub\Hosts\ServiceHub.Host.dotnet.x64\ServiceHub.TestWindowStoreHost.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\ServiceHub\Hosts\ServiceHub.Host.dotnet.x64\ServiceHub.ThreadedWaitDialog.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\ServiceHub\Hosts\ServiceHub.Host.dotnet.x64\ServiceHub.VSDetouredHost.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\ServiceHub\Hosts\ServiceHub.Host.Extensibility.amd64\ServiceHub.Host.Extensibility.x64.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\ServiceHub\Hosts\ServiceHub.Host.netfx.x64\ServiceHub.DataWarehouseHost.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\ServiceHub\Hosts\ServiceHub.Host.netfx.x64\ServiceHub.Host.netfx.x64.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\ServiceHub\Hosts\ServiceHub.Host.netfx.x64\ServiceHub.IntellicodeModelService.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\ServiceHub\Hosts\ServiceHub.Host.netfx.x86\ServiceHub.DataWarehouseHost.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\ServiceHub\Hosts\ServiceHub.Host.netfx.x86\ServiceHub.Host.netfx.x86.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\ServiceHub\Hosts\ServiceHub.Host.netfx.x86\ServiceHub.IdentityHost.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\Tools\errlook.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\Tools\guidgen.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\Tools\makehm.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\Tools\spyxx.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\Tools\spyxx_amd64.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\dotnet\net8.0\runtime\dotnet.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\dotnet\net8.0\runtime\shared\Microsoft.NETCore.App\8.0.15\createdump.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Current\Bin\MSBuild.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Current\Bin\MSBuildTaskHost.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Current\Bin\Tracker.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Current\Bin\amd64\MSBuild.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Current\Bin\amd64\MSBuildTaskHost.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Current\Bin\amd64\Tracker.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Current\Bin\arm64\Tracker.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Current\Bin\Roslyn\csc.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Current\Bin\Roslyn\csi.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Current\Bin\Roslyn\vbc.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Current\Bin\Roslyn\VBCSCompiler.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VisualStudio\NodeJs\node.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VisualStudio\v17.0\TeamTest\Publicize.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Team Tools\DiagnosticsHub\Collector\VSDiagnostics.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Team Tools\DiagnosticsHub\Collector\VSInstr.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Team Tools\DiagnosticsHub\Collector\amd64\InstrHelper.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Team Tools\DiagnosticsHub\Collector\x86\InstrHelper.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Team Tools\Performance Tools\VSPerfReport.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Team Tools\Static Analysis Tools\FxCop\FxCopCmd.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Redist\MSVC\14.42.34433\vc_redist.x64.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Redist\MSVC\14.42.34433\vc_redist.x86.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Redist\MSVC\v143\vc_redist.x64.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Redist\MSVC\v143\vc_redist.x86.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\Llvm\ARM64\bin\clang-format.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\Llvm\ARM64\bin\clang-tidy.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\Llvm\bin\clang-format.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\Llvm\bin\clang-tidy.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\Llvm\x64\bin\clang-format.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\Llvm\x64\bin\clang-tidy.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x64\bscmake.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x64\cl.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x64\cvtres.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x64\dumpbin.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x64\editbin.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x64\ifc.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x64\lib.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x64\link.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x64\llvm-symbolizer.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x64\ml64.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x64\mspdbcmf.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x64\mspdbsrv.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x64\nmake.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x64\pgocvt.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x64\pgomgr.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x64\pgosweep.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x64\undname.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x64\vcperf.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x64\vctip.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x64\xdcmake.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x64\onecore\pgosweep.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x86\bscmake.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x86\cl.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x86\cvtres.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x86\dumpbin.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x86\editbin.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x86\ifc.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x86\lib.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x86\link.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x86\llvm-symbolizer.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x86\ml.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x86\mspdbcmf.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x86\mspdbsrv.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x86\nmake.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x86\pgocvt.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x86\pgomgr.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x86\undname.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x86\vctip.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx64\x86\xdcmake.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x64\bscmake.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x64\cl.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x64\cvtres.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x64\dumpbin.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x64\editbin.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x64\ifc.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x64\lib.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x64\link.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x64\llvm-symbolizer.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x64\ml64.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x64\mspdbcmf.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x64\mspdbsrv.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x64\nmake.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x64\pgocvt.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x64\pgomgr.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x64\undname.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x64\vctip.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x64\xdcmake.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x86\bscmake.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x86\cl.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x86\cvtres.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x86\dumpbin.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x86\editbin.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x86\ifc.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x86\lib.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x86\link.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x86\llvm-symbolizer.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x86\ml.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x86\mspdbcmf.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x86\mspdbsrv.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x86\nmake.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x86\pgocvt.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x86\pgomgr.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x86\pgosweep.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x86\undname.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x86\vcperf.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x86\vctip.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\bin\Hostx86\x86\xdcmake.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\vcpkg\vcpkg.exe
+C:\Program Files\MySQL\MySQL Server 8.0\bin\ibd2sdi.exe
+C:\Program Files\MySQL\MySQL Server 8.0\bin\innochecksum.exe
+C:\Program Files\MySQL\MySQL Server 8.0\bin\lz4_decompress.exe
+C:\Program Files\MySQL\MySQL Server 8.0\bin\myisamchk.exe
+C:\Program Files\MySQL\MySQL Server 8.0\bin\myisamlog.exe
+C:\Program Files\MySQL\MySQL Server 8.0\bin\myisampack.exe
+C:\Program Files\MySQL\MySQL Server 8.0\bin\myisam_ftdump.exe
+C:\Program Files\MySQL\MySQL Server 8.0\bin\mysql.exe
+C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqladmin.exe
+C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqlbinlog.exe
+C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqlcheck.exe
+C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqld.exe
+C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqldump.exe
+C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqlimport.exe
+C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqlpump.exe
+C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqlrouter.exe
+C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqlrouter_keyring.exe
+C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqlrouter_passwd.exe
+C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqlrouter_plugin_info.exe
+C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqlshow.exe
+C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqlslap.exe
+C:\Program Files\MySQL\MySQL Server 8.0\bin\mysql_config_editor.exe
+C:\Program Files\MySQL\MySQL Server 8.0\bin\mysql_migrate_keyring.exe
+C:\Program Files\MySQL\MySQL Server 8.0\bin\mysql_secure_installation.exe
+C:\Program Files\MySQL\MySQL Server 8.0\bin\mysql_ssl_rsa_setup.exe
+C:\Program Files\MySQL\MySQL Server 8.0\bin\mysql_tzinfo_to_sql.exe
+C:\Program Files\MySQL\MySQL Server 8.0\bin\mysql_upgrade.exe
+C:\Program Files\MySQL\MySQL Server 8.0\bin\my_print_defaults.exe
+C:\Program Files\MySQL\MySQL Server 8.0\bin\perror.exe
+C:\Program Files\MySQL\MySQL Server 8.0\bin\zlib_decompress.exe
+C:\Program Files\nodejs\node.exe
+C:\Program Files\NVIDIA Corporation\FrameViewSDK\nvfvsdksvc_x64.exe
+C:\Program Files\NVIDIA Corporation\FrameViewSDK\bin\nvrla.exe
+C:\Program Files\NVIDIA Corporation\FrameViewSDK\bin\PresentMon_x64.exe
+C:\Program Files\NVIDIA Corporation\FrameViewSDK\FvContainer\FvContainer.exe
+C:\Program Files\NVIDIA Corporation\FrameViewSDK\SDK\FvSDKTestClient_Public.exe
+C:\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe
+C:\Program Files\NVIDIA Corporation\NVIDIA app\7z.exe
+C:\Program Files\NVIDIA Corporation\NVIDIA app\CEF\NVIDIA app.exe
+C:\Program Files\NVIDIA Corporation\NVIDIA app\CEF\NVIDIA Overlay.exe
+C:\Program Files\NVIDIA Corporation\NVIDIA app\CEF\NvidiaAppPermissionOc\NVIDIA App Permission.exe
+C:\Program Files\NVIDIA Corporation\NVIDIA app\NvBackend\ApplicationOntology\NvOAWrapperCache.exe
+C:\Program Files\NVIDIA Corporation\NVIDIA app\NvBackend\ApplicationOntology\OAWrapper.exe
+C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR\nvdlisrwrapper.exe
+C:\Program Files\NVIDIA Corporation\NVIDIA app\ShadowPlay\nvsphelper64.exe
+C:\Program Files\NZXT CAM\NZXT CAM.exe
+C:\Program Files\NZXT CAM\Uninstall NZXT CAM.exe
+C:\Program Files\NZXT CAM\resources\elevate.exe
+C:\Program Files\NZXT CAM\resources\app.asar.unpacked\node_modules\@nzxt\cam-core\dist\cam_helper.exe
+C:\Program Files\NZXT CAM\resources\app.asar.unpacked\node_modules\@nzxt\cam-core\dist\firmware-update.exe
+C:\Program Files\NZXT CAM\resources\app.asar.unpacked\node_modules\@nzxt\cam-core\dist\gifsicle.exe
+C:\Program Files\NZXT CAM\resources\app.asar.unpacked\node_modules\@nzxt\cam-core\dist\rvclib-fw-updater.exe
+C:\Program Files\NZXT CAM\resources\app.asar.unpacked\node_modules\@nzxt\cam-core\dist\service.exe
+C:\Program Files\NZXT CAM\resources\app.asar.unpacked\node_modules\@nzxt\cam-core\dist\cam_helper\drivers\asetek\KrakenDriver.exe
+C:\Program Files\NZXT CAM\resources\app.asar.unpacked\node_modules\@nzxt\cam-core\dist\cam_helper\drivers\chipset\ChipsetDriver.exe
+C:\Program Files\NZXT CAM\resources\app.asar.unpacked\node_modules\@nzxt\cam-core\dist\cam_helper\drivers\chipset\Driver Installation Tool\x64\MCP2200DriverInstallationTool.exe
+C:\Program Files\NZXT CAM\resources\app.asar.unpacked\node_modules\@nzxt\cam-core\dist\dts_cmedia_driver\Relay_V1.0.3.0\APO\Service\DtsHPXV2Apo4Service.exe
+C:\Program Files\Razer\Razer Chroma Setup\Uninstall-Chroma.exe
+C:\Program Files\Razer\Razer Synapse Setup\Uninstall-Synapse.exe
+C:\Program Files\Razer\RazerAppEngine\RazerAppEngine.exe
+C:\Program Files\Razer\RazerAppEngine\app-4.0.590\RazerAppEngine.exe
+C:\Program Files\Razer\RazerAppEngine\app-4.0.590\CommonDLL\RzEngineMon.exe
+C:\Program Files\Razer\RazerAppEngine\app-4.0.590\CommonDLL\rzNotification.exe
+C:\Program Files\Razer\RazerAppEngine\app-4.0.590\CommonDLL\RzPowerTool.exe
+C:\Program Files\Razer\RazerAppEngine\app-4.0.590\CommonDLL\RzSecurityTool.exe
+C:\Program Files\Razer\RazerAppEngine cpuz\Uninstall.exe
+C:\Program Files\Razer\razer_elevation_service\razer_elevation_service.exe
+C:\Program Files\RealVNC\VNC Viewer\vncviewer.exe
+C:\Program Files\Red Giant\Services\RGContentService.exe
+C:\Program Files\Red Giant\Services\rguninstaller.exe
+C:\Program Files\Riot Vanguard\installer.exe
+C:\Program Files\Riot Vanguard\log-uploader.exe
+C:\Program Files\Riot Vanguard\vgc.exe
+C:\Program Files\Riot Vanguard\vgm.exe
+C:\Program Files\Riot Vanguard\vgtray.exe
+C:\Program Files\Streamlabs OBS\Streamlabs OBS.exe
+C:\Program Files\Streamlabs OBS\Uninstall Streamlabs OBS.exe
+C:\Program Files\Streamlabs OBS\resources\elevate.exe
+C:\Program Files\Streamlabs OBS\resources\app.asar.unpacked\node_modules\crash-handler\crash-handler-process.exe
+C:\Program Files\Streamlabs OBS\resources\app.asar.unpacked\node_modules\obs-studio-node\crashpad_database_util.exe
+C:\Program Files\Streamlabs OBS\resources\app.asar.unpacked\node_modules\obs-studio-node\crashpad_handler.exe
+C:\Program Files\Streamlabs OBS\resources\app.asar.unpacked\node_modules\obs-studio-node\crashpad_http_upload.exe
+C:\Program Files\Streamlabs OBS\resources\app.asar.unpacked\node_modules\obs-studio-node\ffmpeg.exe
+C:\Program Files\Streamlabs OBS\resources\app.asar.unpacked\node_modules\obs-studio-node\ffprobe.exe
+C:\Program Files\Streamlabs OBS\resources\app.asar.unpacked\node_modules\obs-studio-node\obs-amf-test.exe
+C:\Program Files\Streamlabs OBS\resources\app.asar.unpacked\node_modules\obs-studio-node\obs-ffmpeg-mux.exe
+C:\Program Files\Streamlabs OBS\resources\app.asar.unpacked\node_modules\obs-studio-node\obs-nvenc-test.exe
+C:\Program Files\Streamlabs OBS\resources\app.asar.unpacked\node_modules\obs-studio-node\obs-qsv-test.exe
+C:\Program Files\Streamlabs OBS\resources\app.asar.unpacked\node_modules\obs-studio-node\obs64.exe
+C:\Program Files\Streamlabs OBS\resources\app.asar.unpacked\node_modules\obs-studio-node\data\obs-plugins\win-capture\get-graphics-offsets32.exe
+C:\Program Files\Streamlabs OBS\resources\app.asar.unpacked\node_modules\obs-studio-node\data\obs-plugins\win-capture\get-graphics-offsets64.exe
+C:\Program Files\Streamlabs OBS\resources\app.asar.unpacked\node_modules\obs-studio-node\data\obs-plugins\win-capture\inject-helper32.exe
+C:\Program Files\Streamlabs OBS\resources\app.asar.unpacked\node_modules\obs-studio-node\data\obs-plugins\win-capture\inject-helper64.exe
+C:\Program Files\Streamlabs OBS\resources\app.asar.unpacked\node_modules\obs-studio-node\obs-plugins\64bit\obs-browser-page.exe
+C:\Program Files\Streamlabs OBS\resources\app.asar.unpacked\node_modules\obs-studio-node\obs-plugins\64bit\win-streamlabs-vst.exe
+C:\Program Files\Windows Defender\ConfigSecurityPolicy.exe
+C:\Program Files\Windows Defender\MpCmdRun.exe
+C:\Program Files\Windows Defender\MpCopyAccelerator.exe
+C:\Program Files\Windows Defender\MpDlpCmd.exe
+C:\Program Files\Windows Defender\MsMpEng.exe
+C:\Program Files\Windows Defender\NisSrv.exe
+C:\Program Files\Windows Defender\Offline\OfflineScannerShell.exe
+C:\Program Files\Windows Defender Advanced Threat Protection\MsSense.exe
+C:\Program Files\Windows Defender Advanced Threat Protection\SenseAP.exe
+C:\Program Files\Windows Defender Advanced Threat Protection\SenseAPToast.exe
+C:\Program Files\Windows Defender Advanced Threat Protection\SenseCM.exe
+C:\Program Files\Windows Defender Advanced Threat Protection\SenseDlpProcessor.exe
+C:\Program Files\Windows Defender Advanced Threat Protection\SenseGPParser.exe
+C:\Program Files\Windows Defender Advanced Threat Protection\SenseIdentity.exe
+C:\Program Files\Windows Defender Advanced Threat Protection\SenseImdsCollector.exe
+C:\Program Files\Windows Defender Advanced Threat Protection\SenseIR.exe
+C:\Program Files\Windows Defender Advanced Threat Protection\SenseNdr.exe
+C:\Program Files\Windows Defender Advanced Threat Protection\SenseSampleUploader.exe
+C:\Program Files\Windows Defender Advanced Threat Protection\SenseTracer.exe
+C:\Program Files\Windows Defender Advanced Threat Protection\SenseTVM.exe
+C:\Program Files\Windows Defender Advanced Threat Protection\Classification\SenseCE.exe
+C:\Program Files\Windows Mail\wab.exe
+C:\Program Files\Windows Mail\wabmig.exe
+C:\Program Files\Windows Media Player\setup_wm.exe
+C:\Program Files\Windows Media Player\wmlaunch.exe
+C:\Program Files\Windows Media Player\wmpconfig.exe
+C:\Program Files\Windows Media Player\wmplayer.exe
+C:\Program Files\Windows Media Player\wmpnetwk.exe
+C:\Program Files\Windows Media Player\wmpnscfg.exe
+C:\Program Files\Windows Media Player\wmprph.exe
+C:\Program Files\Windows Media Player\wmpshare.exe
+C:\Program Files\Windows NT\Accessories\wordpad.exe
+C:\Program Files\Windows Photo Viewer\ImagingDevices.exe
+C:\Program Files (x86)\Adobe\Adobe Creative Cloud Experience\CCXProcess.exe
+C:\Program Files (x86)\AnyDesk\AnyDesk.exe
+C:\Program Files (x86)\ASUS\ArmouryDevice\asus_framework.exe
+C:\Program Files (x86)\ASUS\ArmouryDevice\dll\AcPowerNotification\AcPowerNotification.exe
+C:\Program Files (x86)\ASUS\ArmouryDevice\dll\ArmourySocketServer\ArmouryHtmlDebugServer.exe
+C:\Program Files (x86)\ASUS\ArmouryDevice\dll\ArmourySocketServer\ArmourySocketServer.exe
+C:\Program Files (x86)\ASUS\ArmouryDevice\dll\ArmourySocketServer\PreUninstallArmourySocketServer.exe
+C:\Program Files (x86)\ASUS\ArmouryDevice\dll\FilterDriver\AsFilterDriverEx.exe
+C:\Program Files (x86)\ASUS\ArmouryDevice\dll\FilterDriver\x64\devcon.exe
+C:\Program Files (x86)\ASUS\ArmouryDevice\dll\FilterDriver\x64\Win10\ROGMS\ArmouryLiveUpdate.exe
+C:\Program Files (x86)\ASUS\ArmouryDevice\dll\FilterDriver\x64\Win10\ROGMS\ArmouryUpdate.exe
+C:\Program Files (x86)\ASUS\ArmouryDevice\dll\FilterDriver\x64\Win10\ROGMS\killproc.exe
+C:\Program Files (x86)\ASUS\ArmouryDevice\dll\FilterDriver\x64\Win11\ROGMS\ArmouryLiveUpdate.exe
+C:\Program Files (x86)\ASUS\ArmouryDevice\dll\FilterDriver\x64\Win11\ROGMS\ArmouryUpdate.exe
+C:\Program Files (x86)\ASUS\ArmouryDevice\dll\FilterDriver\x64\Win11\ROGMS\killproc.exe
+C:\Program Files (x86)\ASUS\ArmouryDevice\dll\Schedule\AsTaskSchedArg.exe
+C:\Program Files (x86)\ASUS\ArmouryDevice\dll\Schedule\KillProc_framewoork.exe
+C:\Program Files (x86)\ASUS\ArmouryDevice\dll\Schedule\RegSchdTask.exe
+C:\Program Files (x86)\ASUS\ArmouryDevice\dll\ShareFromArmouryIII\Mouse\ROG Strix Impact\P303LocalUpdate.exe
+C:\Program Files (x86)\ASUS\ArmouryDevice\dll\ShareFromArmouryIII\Mouse\ROG Strix Impact\Upgrade_P303\ISP.exe
+C:\Program Files (x86)\ASUS\ArmouryDevice\dll\ShareFromArmouryIII\Mouse\TUF GAMING M3\P305LocalUpdate.exe
+C:\Program Files (x86)\ASUS\ArmouryDevice\dll\ShareFromArmouryIII\Mouse\TUF GAMING M3\Upgrade_P305\P305_FWUpdateTool.exe
+C:\Program Files (x86)\ASUS\ArmouryDevice\dll\ShareFromArmouryIII\Mouse\TUF GAMING P308\P305LocalUpdate.exe
+C:\Program Files (x86)\ASUS\ArmouryDevice\dll\ShareFromArmouryIII\Mouse\TUF GAMING P308\Upgrade_P305\P308_FWUpdateTool.exe
+C:\Program Files (x86)\ASUS\ArmouryDevice\dll\SwAgent\ArmourySwAgent.exe
+C:\Program Files (x86)\ASUS\ArmouryDevice\dll\SwAgent\FanOSD\FanOSD.exe
+C:\Program Files (x86)\ASUS\ArmouryDevice\dll\Tools\RegSchdTask.exe
+C:\Program Files (x86)\ASUS\ASUS PCE-AX1800 Bluetooth Driver\BT\devcon_x64.exe
+C:\Program Files (x86)\ASUS\ASUS PCE-AX1800 Bluetooth Driver\BT\dpinst_x64.exe
+C:\Program Files (x86)\ASUS\ASUS PCE-AX1800 Dual-Band PCIe Wi-Fi Adapter\Drivers\devcon_x64.exe
+C:\Program Files (x86)\ASUS\ASUS PCE-AX1800 Dual-Band PCIe Wi-Fi Adapter\Drivers\dpinst_x64.exe
+C:\Program Files (x86)\ASUS\AsusCertService\AsusCertService.exe
+C:\Program Files (x86)\ASUS\AsusFanControlService\2.03.43\AsusFanControlService.exe
+C:\Program Files (x86)\ASUS\AsusFanControlService\2.03.43\FanSetup.exe
+C:\Program Files (x86)\ASUS\AsusFanControlService\2.03.43\setup.exe
+C:\Program Files (x86)\ASUS\AURA lighting effect add-on\LM_Support.exe
+C:\Program Files (x86)\ASUS\AXSP\4.03.12\atkexComSvc.exe
+C:\Program Files (x86)\ASUS\AXSP\4.03.12\axIns.exe
+C:\Program Files (x86)\ASUS\GameSDK Service\GameSDK.exe
+C:\Program Files (x86)\ASUS\Grid\ASUSGCDriverInitialClient.exe
+C:\Program Files (x86)\ASUS\Grid\AsusGCGridServiceSetup.exe
+C:\Program Files (x86)\ASUS\ROGLSLoader\Armoury Crate Installer.exe
+C:\Program Files (x86)\ASUS\ROGLSLoader\AsusAppxLauncher.exe
+C:\Program Files (x86)\ASUS\ROGLSLoader\AsZip.exe
+C:\Program Files (x86)\ASUS\ROGLSLoader\CheckTool.exe
+C:\Program Files (x86)\ASUS\ROGLSLoader\onePackageLoader.exe
+C:\Program Files (x86)\ASUS\ROGLSLoader\QueryUWP.exe
+C:\Program Files (x86)\ASUS\ROGLSLoader\ROGLSLoader.exe
+C:\Program Files (x86)\ASUS\Update\AsusUpdate.exe
+C:\Program Files (x86)\ASUS\Update\1.3.107.145\AsusCrashHandler.exe
+C:\Program Files (x86)\ASUS\Update\1.3.107.145\AsusCrashHandler64.exe
+C:\Program Files (x86)\ASUS\Update\1.3.107.145\AsusUpdate.exe
+C:\Program Files (x86)\ASUS\Update\1.3.107.145\AsusUpdateBroker.exe
+C:\Program Files (x86)\ASUS\Update\1.3.107.145\AsusUpdateComRegisterShell64.exe
+C:\Program Files (x86)\ASUS\Update\1.3.107.145\AsusUpdateCore.exe
+C:\Program Files (x86)\ASUS\Update\1.3.107.145\AsusUpdateOnDemand.exe
+C:\Program Files (x86)\ASUS\Update\1.3.107.145\AsusUpdater.exe
+C:\Program Files (x86)\ASUS\Update\1.3.107.145\AsusUpdateSetup.exe
+C:\Program Files (x86)\ASUS\Update\1.3.107.145\Get-AppxVersion.exe
+C:\Program Files (x86)\BlueStacks X\7z.exe
+C:\Program Files (x86)\BlueStacks X\BlueStacks X.exe
+C:\Program Files (x86)\BlueStacks X\BlueStacksWeb.exe
+C:\Program Files (x86)\BlueStacks X\BlueStacksXUninstaller.exe
+C:\Program Files (x86)\BlueStacks X\Cloud Game.exe
+C:\Program Files (x86)\Common Files\Adobe\Adobe Desktop Common\ADS\Adobe Desktop Service.exe
+C:\Program Files (x86)\Common Files\Adobe\Adobe Desktop Common\ADS\CRLogTransport.exe
+C:\Program Files (x86)\Common Files\Adobe\Adobe Desktop Common\ADS\CRWindowsClientService.exe
+C:\Program Files (x86)\Common Files\Adobe\Adobe Desktop Common\ADS\customHook\ADSCustomHook.exe
+C:\Program Files (x86)\Common Files\Adobe\Adobe Desktop Common\HDBox\Adobe Update Helper.exe
+C:\Program Files (x86)\Common Files\Adobe\Adobe Desktop Common\HDBox\CRLogTransport.exe
+C:\Program Files (x86)\Common Files\Adobe\Adobe Desktop Common\HDBox\CRWindowsClientService.exe
+C:\Program Files (x86)\Common Files\Adobe\Adobe Desktop Common\HDBox\HDHelper.exe
+C:\Program Files (x86)\Common Files\Adobe\Adobe Desktop Common\HDBox\Set-up.exe
+C:\Program Files (x86)\Common Files\Adobe\Adobe Desktop Common\HDBox\Setup.exe
+C:\Program Files (x86)\Common Files\Adobe\Adobe Desktop Common\HDBox\TokenResolverx64.exe
+C:\Program Files (x86)\Common Files\Adobe\Adobe Desktop Common\HDBox\Uninstaller.exe
+C:\Program Files (x86)\Common Files\Adobe\Adobe Desktop Common\HDBox\customhook\HDCoreCustomHook.exe
+C:\Program Files (x86)\Common Files\Adobe\Adobe Desktop Common\IPCBox\AdobeIPCBroker.exe
+C:\Program Files (x86)\Common Files\Adobe\Adobe Desktop Common\IPCBox\CRLogTransport.exe
+C:\Program Files (x86)\Common Files\Adobe\Adobe Desktop Common\IPCBox\CRWindowsClientService.exe
+C:\Program Files (x86)\Common Files\Adobe\Adobe Desktop Common\IPCBox\customhook\AdobeIPCBrokerCustomHook.exe
+C:\Program Files (x86)\Common Files\Adobe\Adobe Desktop Common\LCC\adobe_licensing_helper.exe
+C:\Program Files (x86)\Common Files\Adobe\Adobe Desktop Common\Runtime\customhook\RuntimeCustomHook.exe
+C:\Program Files (x86)\Common Files\Adobe\Adobe Desktop Common\Runtime\customhook\vc12\32bit\vcredist_x86.exe
+C:\Program Files (x86)\Common Files\Adobe\Adobe Desktop Common\Runtime\customhook\vc12\64bit\vcredist_x64.exe
+C:\Program Files (x86)\Common Files\Adobe\Adobe Desktop Common\Runtime\customhook\vc13\32bit\vcredist_x86.exe
+C:\Program Files (x86)\Common Files\Adobe\Adobe Desktop Common\Runtime\customhook\vc13\64bit\vcredist_x64.exe
+C:\Program Files (x86)\Common Files\Adobe\Adobe Desktop Common\Runtime\customhook\vc14\32bit\vcredist_x86.exe
+C:\Program Files (x86)\Common Files\Adobe\Adobe Desktop Common\Runtime\customhook\vc14\64bit\vcredist_x64.exe
+C:\Program Files (x86)\Common Files\Adobe\OOBE\PDApp\IPC\AdobeIPCBroker.exe
+C:\Program Files (x86)\Common Files\Adobe\OOBE\PDApp\IPC\customhook\AdobeIPCBrokerCustomHook.exe
+C:\Program Files (x86)\Common Files\Java\Java Update\jaureg.exe
+C:\Program Files (x86)\Common Files\Java\Java Update\jucheck.exe
+C:\Program Files (x86)\Common Files\Java\Java Update\jusched.exe
+C:\Program Files (x86)\Common Files\Microsoft Shared\ink\pipanel.exe
+C:\Program Files (x86)\Common Files\Microsoft Shared\ink\TabTip32.exe
+C:\Program Files (x86)\Common Files\Microsoft Shared\MSEnv\VSLauncher.exe
+C:\Program Files (x86)\Common Files\Microsoft Shared\MSInfo\msinfo32.exe
+C:\Program Files (x86)\Common Files\Microsoft Shared\VS7Debug\VsImmersiveActivateHelper.exe
+C:\Program Files (x86)\Common Files\Microsoft Shared\VSTO\10.0\VSTOInstaller.exe
+C:\Program Files (x86)\Common Files\Oracle\Java\javapath\java.exe
+C:\Program Files (x86)\Common Files\Oracle\Java\javapath\javaw.exe
+C:\Program Files (x86)\Common Files\Oracle\Java\javapath\javaws.exe
+C:\Program Files (x86)\Common Files\Oracle\Java\javapath_target_286518703\java.exe
+C:\Program Files (x86)\Common Files\Oracle\Java\javapath_target_286518703\javaw.exe
+C:\Program Files (x86)\Common Files\Oracle\Java\javapath_target_286518703\javaws.exe
+C:\Program Files (x86)\EasyAntiCheat_EOS\EasyAntiCheat_EOS.exe
+C:\Program Files (x86)\Epic Games\DirectXRedist\DXSETUP.exe
+C:\Program Files (x86)\Epic Games\Epic Online Services\EpicOnlineServices.exe
+C:\Program Files (x86)\Epic Games\Epic Online Services\EpicOnlineServicesInstallHelper.exe
+C:\Program Files (x86)\Epic Games\Epic Online Services\EpicOnlineServicesUIHelper.exe
+C:\Program Files (x86)\Epic Games\Epic Online Services\EpicOnlineServicesUserHelper.exe
+C:\Program Files (x86)\Epic Games\Epic Online Services\.egstore\old.ver\EpicOnlineServicesInstallHelper.exe
+C:\Program Files (x86)\Epic Games\Epic Online Services\.egstore\old.ver\EpicOnlineServicesUIHelper.exe
+C:\Program Files (x86)\Epic Games\Epic Online Services\.egstore\old.ver\EpicOnlineServicesUserHelper.exe
+C:\Program Files (x86)\Epic Games\Epic Online Services\.egstore\old.ver\service\EpicOnlineServicesHost.exe
+C:\Program Files (x86)\Epic Games\Epic Online Services\.egstore\rollback\EpicOnlineServicesInstallHelper.exe
+C:\Program Files (x86)\Epic Games\Epic Online Services\.egstore\rollback\EpicOnlineServicesUIHelper.exe
+C:\Program Files (x86)\Epic Games\Epic Online Services\.egstore\rollback\EpicOnlineServicesUserHelper.exe
+C:\Program Files (x86)\Epic Games\Epic Online Services\.egstore\rollback\service\EpicOnlineServicesHost.exe
+C:\Program Files (x86)\Epic Games\Epic Online Services\Engine\Binaries\Win32\CrashReportClient.exe
+C:\Program Files (x86)\Epic Games\Epic Online Services\Engine\Binaries\Win32\EOSInstallHelperV2.exe
+C:\Program Files (x86)\Epic Games\Epic Online Services\Engine\Binaries\Win64\CrashReportClient.exe
+C:\Program Files (x86)\Epic Games\Epic Online Services\managedArtifacts\98bc04bc842e4906993fd6d6644ffb8d\EOSOverlayRenderer-Win32-Shipping.exe
+C:\Program Files (x86)\Epic Games\Epic Online Services\managedArtifacts\98bc04bc842e4906993fd6d6644ffb8d\EOSOverlayRenderer-Win64-Shipping.exe
+C:\Program Files (x86)\Epic Games\Epic Online Services\managedArtifacts\98bc04bc842e4906993fd6d6644ffb8d\Engine\Binaries\Win32\CrashReportClient.exe
+C:\Program Files (x86)\Epic Games\Epic Online Services\service\EpicOnlineServicesHost.exe
+C:\Program Files (x86)\Epic Games\Launcher\Engine\Binaries\Win32\CrashReportClient.exe
+C:\Program Files (x86)\Epic Games\Launcher\Engine\Binaries\Win64\CrashReportClient.exe
+C:\Program Files (x86)\Epic Games\Launcher\Engine\Binaries\Win64\EpicGamesLauncher.exe
+C:\Program Files (x86)\Epic Games\Launcher\Engine\Binaries\Win64\EpicWebHelper.exe
+C:\Program Files (x86)\Epic Games\Launcher\Engine\Binaries\Win64\UnrealEngineLauncher.exe
+C:\Program Files (x86)\Epic Games\Launcher\Engine\Binaries\Win64\UnrealVersionSelector.exe
+C:\Program Files (x86)\Epic Games\Launcher\Portal\Binaries\Win32\EpicGamesLauncher.exe
+C:\Program Files (x86)\Epic Games\Launcher\Portal\Binaries\Win64\EpicGamesLauncher.exe
+C:\Program Files (x86)\Epic Games\Launcher\Portal\Binaries\Win64\EpicGamesUpdater.exe
+C:\Program Files (x86)\Epic Games\Launcher\Portal\Extras\EOS\EpicOnlineServicesInstaller.exe
+C:\Program Files (x86)\Epic Games\Launcher\Portal\Extras\EOS\InstallChainer.exe
+C:\Program Files (x86)\Epic Games\Launcher\Portal\Extras\EOSBootStrapper\EOSBootStrapper.exe
+C:\Program Files (x86)\Epic Games\Launcher\Portal\Extras\Overlay\EOSOverlayRenderer-Win32-Shipping.exe
+C:\Program Files (x86)\Epic Games\Launcher\Portal\Extras\Overlay\EOSOverlayRenderer-Win64-Shipping.exe
+C:\Program Files (x86)\Epic Games\Launcher\Portal\Extras\Overlay\Engine\Binaries\Win32\CrashReportClient.exe
+C:\Program Files (x86)\Geekbench 6\Geekbench 6.exe
+C:\Program Files (x86)\Geekbench 6\geekbench6.exe
+C:\Program Files (x86)\Geekbench 6\geekbench_avx2.exe
+C:\Program Files (x86)\Geekbench 6\geekbench_x86_64.exe
+C:\Program Files (x86)\Geekbench 6\Uninstall.exe
+C:\Program Files (x86)\Google\GoogleUpdater\147.0.7703.0\updater.exe
+C:\Program Files (x86)\Google\Update\GoogleUpdate.exe
+C:\Program Files (x86)\InstallShield Installation Information\{339A6383-7862-46DA-8A9D-E84180EF9424}\FrameworkServiceSetup.exe
+C:\Program Files (x86)\InstallShield Installation Information\{339A6383-7862-46DA-8A9D-E84180EF9424}\setup.exe
+C:\Program Files (x86)\InstallShield Installation Information\{6EE02C78-E908-493B-B1A6-D64AFC53002F}\SdkSetup.exe
+C:\Program Files (x86)\InstallShield Installation Information\{6EE02C78-E908-493B-B1A6-D64AFC53002F}\setup.exe
+C:\Program Files (x86)\InstallShield Installation Information\{C180DF90-0CDF-40F3-B9C7-0F36973BBEF7}\setup.exe
+C:\Program Files (x86)\InstallShield Installation Information\{F80392A6-68E0-409A-B8B7-D434B204EC71}\setup.exe
+C:\Program Files (x86)\Interhaptics\Uninstall.exe
+C:\Program Files (x86)\Interhaptics\HapticService\HapticService.exe
+C:\Program Files (x86)\Internet Explorer\ExtExport.exe
+C:\Program Files (x86)\Internet Explorer\ieinstal.exe
+C:\Program Files (x86)\Internet Explorer\ielowutil.exe
+C:\Program Files (x86)\Internet Explorer\iexplore.exe
+C:\Program Files (x86)\LightingService\AsusInstallVerifier.exe
+C:\Program Files (x86)\LightingService\LightingService.exe
+C:\Program Files (x86)\LightingService\Screen_intf.exe
+C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+C:\Program Files (x86)\Microsoft\Edge\Application\msedge_proxy.exe
+C:\Program Files (x86)\Microsoft\Edge\Application\pwahelper.exe
+C:\Program Files (x86)\Microsoft\Edge\Application\145.0.3800.82\cookie_exporter.exe
+C:\Program Files (x86)\Microsoft\Edge\Application\145.0.3800.82\elevated_tracing_service.exe
+C:\Program Files (x86)\Microsoft\Edge\Application\145.0.3800.82\elevation_service.exe
+C:\Program Files (x86)\Microsoft\Edge\Application\145.0.3800.82\identity_helper.exe
+C:\Program Files (x86)\Microsoft\Edge\Application\145.0.3800.82\mscopilot.exe
+C:\Program Files (x86)\Microsoft\Edge\Application\145.0.3800.82\msedge.exe
+C:\Program Files (x86)\Microsoft\Edge\Application\145.0.3800.82\msedgewebview2.exe
+C:\Program Files (x86)\Microsoft\Edge\Application\145.0.3800.82\msedge_proxy.exe
+C:\Program Files (x86)\Microsoft\Edge\Application\145.0.3800.82\msedge_pwa_launcher.exe
+C:\Program Files (x86)\Microsoft\Edge\Application\145.0.3800.82\notification_click_helper.exe
+C:\Program Files (x86)\Microsoft\Edge\Application\145.0.3800.82\notification_helper.exe
+C:\Program Files (x86)\Microsoft\Edge\Application\145.0.3800.82\passkey_authenticator_plugin.exe
+C:\Program Files (x86)\Microsoft\Edge\Application\145.0.3800.82\pwahelper.exe
+C:\Program Files (x86)\Microsoft\Edge\Application\145.0.3800.82\BHO\ie_to_edge_stub.exe
+C:\Program Files (x86)\Microsoft\Edge\Application\145.0.3800.82\Installer\copilot_setup.exe
+C:\Program Files (x86)\Microsoft\Edge\Application\145.0.3800.82\Installer\setup.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\145.0.3800.70\cookie_exporter.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\145.0.3800.70\elevated_tracing_service.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\145.0.3800.70\elevation_service.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\145.0.3800.70\identity_helper.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\145.0.3800.70\mscopilot.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\145.0.3800.70\msedge.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\145.0.3800.70\msedgewebview2.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\145.0.3800.70\msedge_proxy.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\145.0.3800.70\msedge_pwa_launcher.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\145.0.3800.70\notification_helper.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\145.0.3800.70\pwahelper.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\145.0.3800.70\BHO\ie_to_edge_stub.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\145.0.3800.70\Installer\copilot_setup.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\145.0.3800.70\Installer\setup.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\145.0.3800.82\cookie_exporter.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\145.0.3800.82\elevated_tracing_service.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\145.0.3800.82\elevation_service.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\145.0.3800.82\identity_helper.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\145.0.3800.82\mscopilot.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\145.0.3800.82\msedge.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\145.0.3800.82\msedgewebview2.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\145.0.3800.82\msedge_proxy.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\145.0.3800.82\msedge_pwa_launcher.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\145.0.3800.82\notification_helper.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\145.0.3800.82\pwahelper.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\145.0.3800.82\BHO\ie_to_edge_stub.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\145.0.3800.82\Installer\copilot_setup.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\145.0.3800.82\Installer\setup.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\Optimized\cookie_exporter.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\Optimized\elevated_tracing_service.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\Optimized\elevation_service.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\Optimized\identity_helper.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\Optimized\mscopilot.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\Optimized\msedge.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\Optimized\msedgewebview2.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\Optimized\msedge_proxy.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\Optimized\msedge_pwa_launcher.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\Optimized\notification_helper.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\Optimized\pwahelper.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\Optimized\BHO\ie_to_edge_stub.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\Optimized\Installer\copilot_setup.exe
+C:\Program Files (x86)\Microsoft\EdgeCore\Optimized\Installer\setup.exe
+C:\Program Files (x86)\Microsoft\EdgeUpdate\CopilotUpdate.exe
+C:\Program Files (x86)\Microsoft\EdgeUpdate\MicrosoftEdgeUpdate.exe
+C:\Program Files (x86)\Microsoft\EdgeUpdate\1.3.223.11\CopilotUpdate.exe
+C:\Program Files (x86)\Microsoft\EdgeUpdate\1.3.223.11\MicrosoftEdgeComRegisterShellARM64.exe
+C:\Program Files (x86)\Microsoft\EdgeUpdate\1.3.223.11\MicrosoftEdgeUpdate.exe
+C:\Program Files (x86)\Microsoft\EdgeUpdate\1.3.223.11\MicrosoftEdgeUpdateBroker.exe
+C:\Program Files (x86)\Microsoft\EdgeUpdate\1.3.223.11\MicrosoftEdgeUpdateComRegisterShell64.exe
+C:\Program Files (x86)\Microsoft\EdgeUpdate\1.3.223.11\MicrosoftEdgeUpdateCore.exe
+C:\Program Files (x86)\Microsoft\EdgeUpdate\1.3.223.11\MicrosoftEdgeUpdateOnDemand.exe
+C:\Program Files (x86)\Microsoft\EdgeUpdate\1.3.223.11\MicrosoftEdgeUpdateSetup.exe
+C:\Program Files (x86)\Microsoft\EdgeUpdate\Download\{56EB18F8-B008-4CBD-B6D2-8C97FE7E9062}\145.0.3800.82\MicrosoftEdge_X64_145.0.3800.82_145.0.3800.70.exe
+C:\Program Files (x86)\Microsoft\EdgeUpdate\Download\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}\145.0.3800.82\MicrosoftEdge_X64_145.0.3800.82_145.0.3800.70.exe
+C:\Program Files (x86)\Microsoft\EdgeUpdate\Download\{F3C4FE00-EFD5-403B-9569-398A20F1BA4A}\1.3.223.11\MicrosoftEdgeUpdateSetup_X86_1.3.223.11.exe
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\145.0.3800.70\cookie_exporter.exe
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\145.0.3800.70\elevated_tracing_service.exe
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\145.0.3800.70\elevation_service.exe
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\145.0.3800.70\identity_helper.exe
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\145.0.3800.70\mscopilot.exe
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\145.0.3800.70\msedge.exe
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\145.0.3800.70\msedgewebview2.exe
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\145.0.3800.70\msedge_proxy.exe
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\145.0.3800.70\msedge_pwa_launcher.exe
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\145.0.3800.70\notification_helper.exe
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\145.0.3800.70\pwahelper.exe
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\145.0.3800.70\BHO\ie_to_edge_stub.exe
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\145.0.3800.70\Installer\copilot_setup.exe
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\145.0.3800.70\Installer\setup.exe
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\145.0.3800.82\cookie_exporter.exe
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\145.0.3800.82\elevated_tracing_service.exe
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\145.0.3800.82\elevation_service.exe
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\145.0.3800.82\identity_helper.exe
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\145.0.3800.82\mscopilot.exe
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\145.0.3800.82\msedge.exe
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\145.0.3800.82\msedgewebview2.exe
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\145.0.3800.82\msedge_proxy.exe
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\145.0.3800.82\msedge_pwa_launcher.exe
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\145.0.3800.82\notification_helper.exe
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\145.0.3800.82\pwahelper.exe
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\145.0.3800.82\BHO\ie_to_edge_stub.exe
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\145.0.3800.82\Installer\copilot_setup.exe
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\145.0.3800.82\Installer\setup.exe
+C:\Program Files (x86)\Microsoft Visual Studio\Installer\feedback.exe
+C:\Program Files (x86)\Microsoft Visual Studio\Installer\InstallCleanup.exe
+C:\Program Files (x86)\Microsoft Visual Studio\Installer\Microsoft.VisualStudio.Setup.ToastNotification.exe
+C:\Program Files (x86)\Microsoft Visual Studio\Installer\setup.exe
+C:\Program Files (x86)\Microsoft Visual Studio\Installer\VSInstallerElevationService.exe
+C:\Program Files (x86)\Microsoft Visual Studio\Installer\vswhere.exe
+C:\Program Files (x86)\Microsoft Visual Studio\Installer\vs_installer.exe
+C:\Program Files (x86)\Microsoft Visual Studio\Installer\vs_installer.windows.exe
+C:\Program Files (x86)\Microsoft Visual Studio\Installer\vs_installershell.exe
+C:\Program Files (x86)\Microsoft Visual Studio\Installer\vs_layout.exe
+C:\Program Files (x86)\Microsoft Visual Studio\Installer\Feedback\dump64.exe
+C:\Program Files (x86)\Microsoft Visual Studio\Installer\Feedback\dump64a.exe
+C:\Program Files (x86)\Microsoft Visual Studio\Installer\resources\app\layout\setup.exe
+C:\Program Files (x86)\Microsoft Visual Studio\Installer\resources\app\ServiceHub\Services\Microsoft.VisualStudio.Setup.Service\BackgroundDownload.exe
+C:\Program Files (x86)\Microsoft Visual Studio\Installer\resources\app\ServiceHub\Services\Microsoft.VisualStudio.Setup.Service\CheckHyperVHost.exe
+C:\Program Files (x86)\Microsoft Visual Studio\Installer\resources\app\ServiceHub\Services\Microsoft.VisualStudio.Setup.Service\VSHiveStub.exe
+C:\Program Files (x86)\Microsoft Visual Studio\Installer\resources\app\ServiceHub\Services\Microsoft.VisualStudio.Setup.Service\VSIXAutoUpdate.exe
+C:\Program Files (x86)\Microsoft Visual Studio\Installer\resources\app\ServiceHub\Services\Microsoft.VisualStudio.Setup.Service\VSIXConfigurationUpdater.exe
+C:\Program Files (x86)\Microsoft Visual Studio\Installer\resources\app\ServiceHub\Services\Microsoft.VisualStudio.Setup.Service\VSIXInstaller.exe
+C:\Program Files (x86)\Microsoft Visual Studio\Shared\Common\DiagnosticsHub.Collection.Service\StandardCollector.Service.exe
+C:\Program Files (x86)\Microsoft Visual Studio\Shared\Common\VSPerfCollectionTools\vs2022\VSPerfASPNetCmd.exe
+C:\Program Files (x86)\Microsoft Visual Studio\Shared\Common\VSPerfCollectionTools\vs2022\VSPerfCmd.exe
+C:\Program Files (x86)\Microsoft Visual Studio\Shared\Common\VSPerfCollectionTools\vs2022\VSPerfMon.exe
+C:\Program Files (x86)\Microsoft Visual Studio\Shared\Common\VSPerfCollectionTools\vs2022\VSPerfSrv.exe
+C:\Program Files (x86)\Microsoft Visual Studio\Shared\Common\VSPerfCollectionTools\vs2022\x64\VSPerfCmd.exe
+C:\Program Files (x86)\Microsoft Visual Studio\Shared\Common\VSPerfCollectionTools\vs2022\x64\VSPerfMon.exe
+C:\Program Files (x86)\Microsoft Visual Studio\Shared\Common\VSPerfCollectionTools\vs2022\x64\VSPerfSrv.exe
+C:\Program Files (x86)\Microsoft Visual Studio\Shared\GitHubProtocolHandler\Microsoft.VisualStudio.GitHubProtocolHandler.exe
+C:\Program Files (x86)\Microsoft Visual Studio\Shared\VsWebProtocolSelector\Microsoft.VisualStudio.VsWebProtocolSelector.exe
+C:\Program Files (x86)\MySQL\MySQL Installer for Windows\MySQLInstaller.exe
+C:\Program Files (x86)\MySQL\MySQL Installer for Windows\MySQLInstallerConsole.exe
+C:\Program Files (x86)\MySQL\MySQL Installer for Windows\MySQLInstallerLauncher.exe
+C:\Program Files (x86)\MySQL\MySQL Installer for Windows\MySQLInstallerUpdater.exe
+C:\Program Files (x86)\Razer\ChromaBroadcast\Razer_Chroma_Connect_SDK_Uninstaller.exe
+C:\Program Files (x86)\Razer\ChromaBroadcast\bin\RzChromaConnectClient.exe
+C:\Program Files (x86)\Razer\ChromaBroadcast\temp\Razer_Chroma_Connect_SDK_Core_v3.1.5.exe
+C:\Program Files (x86)\Razer\ChromaBroadcast\temp\SetEnvVar.exe
+C:\Program Files (x86)\Razer\PID008cDrv\Drivers\DPInst_amd64.exe
+C:\Program Files (x86)\Razer\PID008cDrv\Drivers\Removeinf.exe
+C:\Program Files (x86)\Razer\PID02b0Drv\Drivers\DPInst_amd64.exe
+C:\Program Files (x86)\Razer\PID02b0Drv\Drivers\Removeinf.exe
+C:\Program Files (x86)\Razer\Razer Cortex\CortexLauncher.exe
+C:\Program Files (x86)\Razer\Razer Cortex\CortexLauncherService.exe
+C:\Program Files (x86)\Razer\Razer Cortex\createdump.exe
+C:\Program Files (x86)\Razer\Razer Cortex\FPSRunner.exe
+C:\Program Files (x86)\Razer\Razer Cortex\MicrosoftEdgeWebview2Setup.exe
+C:\Program Files (x86)\Razer\Razer Cortex\Razer.InGameOverlay.exe
+C:\Program Files (x86)\Razer\Razer Cortex\Razer.MachineID.exe
+C:\Program Files (x86)\Razer\Razer Cortex\Razer.MiniGame.exe
+C:\Program Files (x86)\Razer\Razer Cortex\Razer.VideoRecorder.exe
+C:\Program Files (x86)\Razer\Razer Cortex\RazerCleanHelper.exe
+C:\Program Files (x86)\Razer\Razer Cortex\RazerComponentsController.exe
+C:\Program Files (x86)\Razer\Razer Cortex\RazerCortex.exe
+C:\Program Files (x86)\Razer\Razer Cortex\RazerCortex.Shell.exe
+C:\Program Files (x86)\Razer\Razer Cortex\RazerCortexBoostHelper.exe
+C:\Program Files (x86)\Razer\Razer Cortex\unins000.exe
+C:\Program Files (x86)\Razer\Razer Cortex\UninstallPowerPlans.exe
+C:\Program Files (x86)\Razer\Razer Cortex\NETFramework\RazerCortex.CrashReporter.exe
+C:\Program Files (x86)\Razer\Razer Cortex\NETFramework\RazerCortex.InstallBigData.exe
+C:\Program Files (x86)\Razer\Razer Services\GMS3\CrashReporter.exe
+C:\Program Files (x86)\Razer\Razer Services\GMS3\createdump.exe
+C:\Program Files (x86)\Razer\Razer Services\GMS3\GameManagerService3.exe
+C:\Program Files (x86)\Razer\Razer Services\GMS3\GMSServiceRegister.exe
+C:\Program Files (x86)\Razer\Razer Services\GMS3\unins000.exe
+C:\Program Files (x86)\Razer\Razer Services\Razer Central\CefSharp.BrowserSubprocess.exe
+C:\Program Files (x86)\Razer\Razer Services\Razer Central\ndp48-web.exe
+C:\Program Files (x86)\Razer\Razer Services\Razer Central\Razer Central.exe
+C:\Program Files (x86)\Razer\Razer Services\Razer Central\Razer Updater.exe
+C:\Program Files (x86)\Razer\Razer Services\Razer Central\RazerCentralService.exe
+C:\Program Files (x86)\Razer\RzComDriver\Drivers\DPInst_amd64.exe
+C:\Program Files (x86)\Razer\RzComDriver\Drivers\Removeinf.exe
+C:\Program Files (x86)\Razer\RzS3WizardPkg\RzS3WizardPkgS3.exe
+C:\Program Files (x86)\Razer Chroma SDK\Razer_Chroma_SDK_Uninstaller.exe
+C:\Program Files (x86)\Razer Chroma SDK\bin\RzChromaStreamServer.exe
+C:\Program Files (x86)\Razer Chroma SDK\bin\RzChromaStreamSession.exe
+C:\Program Files (x86)\Razer Chroma SDK\bin\RzDiagnosticService.exe
+C:\Program Files (x86)\Razer Chroma SDK\bin\RzSDKClient.exe
+C:\Program Files (x86)\Razer Chroma SDK\bin\RzSDKClientS.exe
+C:\Program Files (x86)\Razer Chroma SDK\bin\RzSDKServer.exe
+C:\Program Files (x86)\Razer Chroma SDK\bin\RzSDKService.exe
+C:\Program Files (x86)\Razer Chroma SDK\bin\RzSvcHost.exe
+C:\Program Files (x86)\Razer Chroma SDK\temp\chroma_sdk_033901_patch_extension.exe
+C:\Program Files (x86)\Razer Chroma SDK\temp\Razer_Chroma_Stream_v1.3.2.exe
+C:\Program Files (x86)\Razer Chroma SDK\temp\SetEnvVar.exe
+C:\Program Files (x86)\Splashtop\Splashtop Remote\Client for STB\clientoobe.exe
+C:\Program Files (x86)\Splashtop\Splashtop Remote\Client for STB\Elevator.exe
+C:\Program Files (x86)\Splashtop\Splashtop Remote\Client for STB\SRUpdate.exe
+C:\Program Files (x86)\Splashtop\Splashtop Remote\Client for STB\SRUpdateAPI.exe
+C:\Program Files (x86)\Splashtop\Splashtop Remote\Client for STB\SRUpdateService.exe
+C:\Program Files (x86)\Splashtop\Splashtop Remote\Client for STB\SRUsbService.exe
+C:\Program Files (x86)\Splashtop\Splashtop Remote\Client for STB\strwinchat.exe
+C:\Program Files (x86)\Splashtop\Splashtop Remote\Client for STB\strwinclt.exe
+C:\Program Files (x86)\Splashtop\Splashtop Remote\Client for STB\strwincmpt.exe
+C:\Program Files (x86)\Splashtop\Splashtop Remote\Client for STB\strwinfile.exe
+C:\Program Files (x86)\Splashtop\Splashtop Remote\Client for STB\strwinsession.exe
+C:\Program Files (x86)\Splashtop\Splashtop Remote\Client for STB\Driver\STVirtualUSB\VH\arm64\SRUsb.exe
+C:\Program Files (x86)\Splashtop\Splashtop Remote\Client for STB\Driver\STVirtualUSB\VH\x64\SRUsb.exe
+C:\Program Files (x86)\Splashtop\Splashtop Remote\Client for STB\Driver\STVirtualUSB\VH\x86\SRUsb.exe
+C:\Program Files (x86)\Splashtop\Splashtop Remote\Client for STB\Driver\STVirtualUSB\x64\STVirtualUSB.exe
+C:\Program Files (x86)\Splashtop\Splashtop Remote\Client for STB\Driver\STVirtualUSB\x64\UsbDkController.exe
+C:\Program Files (x86)\Splashtop\Splashtop Remote\Client for STB\Driver\STVirtualUSB\x86\STVirtualUSB.exe
+C:\Program Files (x86)\Splashtop\Splashtop Remote\Client for STB\Driver\STVirtualUSB\x86\UsbDkController.exe
+C:\Program Files (x86)\Splashtop\Splashtop Remote\Client for STB\Driver\STVirtualUSB\x86\UsbDkInstHelper.exe
+C:\Program Files (x86)\Splashtop\Splashtop Remote\Client for STB\Driver\utils\DIFxCmd.exe
+C:\Program Files (x86)\Splashtop\Splashtop Remote\Client for STB\Driver\utils\DIFxCmd64.exe
+C:\Program Files (x86)\Splashtop\Splashtop Remote\Client for STB\Driver\utils\STVUSBUninstall.exe
+C:\Program Files (x86)\Splashtop\Splashtop Remote\Client for STB\Driver\utils\STVUSBUninstall64.exe
+C:\Program Files (x86)\Splashtop\Splashtop Remote\Client for STB\Driver\Wacom\x64\SRWacomUtil64.exe
+C:\Program Files (x86)\Splashtop\Splashtop Remote\Client for STB\Driver\Wacom\x86\SRWacomUtil32.exe
+C:\Program Files (x86)\Splashtop\Splashtop Remote\Client for STB\Support\ClientUtil.exe
+C:\Program Files (x86)\Splashtop\Splashtop Remote\Client for STB\Support\SSU_Clean.exe
+C:\Program Files (x86)\Splashtop\Splashtop Remote\Client for STB\V4\src.exe
+C:\Program Files (x86)\Splashtop\Splashtop Remote\Client for STB\wbs-agent\projects\viewit\wbs_agent.exe
+C:\Program Files (x86)\Splashtop\Splashtop Remote\Client for STB\Webview\SRWebview.exe
+C:\Program Files (x86)\Windows Defender\MpCmdRun.exe
+C:\Program Files (x86)\Windows Kits\10\App Certification Kit\aitstatic.exe
+C:\Program Files (x86)\Windows Kits\10\App Certification Kit\appcert.exe
+C:\Program Files (x86)\Windows Kits\10\App Certification Kit\appcertui.exe
+C:\Program Files (x86)\Windows Kits\10\App Certification Kit\makeappx.exe
+C:\Program Files (x86)\Windows Kits\10\App Certification Kit\microsoft.windows.softwarelogo.appxlauncher.exe
+C:\Program Files (x86)\Windows Kits\10\App Certification Kit\microsoft.windows.softwarelogo.taskengine.exe
+C:\Program Files (x86)\Windows Kits\10\App Certification Kit\rmlogotest.exe
+C:\Program Files (x86)\Windows Kits\10\App Certification Kit\signtool.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm\accevent.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm\computerhardwareids.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm\cppwinrt.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm\DeployUtil.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm\dxcapsviewer.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm\filetypeverifier.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm\filtdump.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm\filtreg.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm\ftquery.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm\ifilttst.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm\inspect.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm\mbidgenerator.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm\mftrace.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm\MsiCert.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm\MsiDb.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm\MsiFiler.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm\MsiInfo.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm\Msimerg.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm\MsiMsp.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm\MsiTran.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm\signtool.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm\topoedit.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm\tracelog.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm\WiLogUtl.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm\wstraceutil.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm\AccChecker\AccCheckConsole.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm\AccChecker\acccheckui.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm\UIAVerify\VisualUIAVerifyNative.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\accevent.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\adpcmencode3.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\betest.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\cameraprofiletool.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\cert2spc.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\certmgr.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\ComparePackage.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\computerhardwareids.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\convert-moftoprovider.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\cppwinrt.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\ctrpp.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\DeployUtil.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\dxc.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\dxcapsviewer.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\espexe.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\extidgen.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\filetypeverifier.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\filtdump.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\filtreg.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\ftquery.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\fxc.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\gamesaveutil.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\genmanifest.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\graphedt.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\ifilttst.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\inspect.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\isxps.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\jsconstraintdebug.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\makeappx.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\makecat.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\MakeCert.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\makepri.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\mbidgenerator.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\mc.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\mdmerge.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\mftrace.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\midl.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\midlc.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\midlrt.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\mt.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\muirct.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\oleview.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\PackageEditor.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\pktextract.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\pvk2pfx.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\rc.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\regwinmd.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\signtool.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\SkTool.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\StoreUploader.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\TB3x.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\topoedit.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\tracefmt.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\tracelog.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\tracepdb.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\traceview.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\tracewpp.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\uuidgen.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\veiid.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\vsdiagview.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\vshadow.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\vssagent.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\vsstrace.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\vstorcontrol.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\vswriter.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\WinAppDeployCmd.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\winmdidl.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\wsddebug_client.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\wsddebug_host.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\wstracedump.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\wstraceutil.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\wsutil.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\xpsanalyzer.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\xpsconverter.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\AccChecker\AccCheckConsole.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\AccChecker\acccheckui.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\arm64\UIAVerify\VisualUIAVerifyNative.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\chpe\cppwinrt.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\accevent.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\adpcmencode3.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\betest.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\cameraprofiletool.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\cert2spc.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\certmgr.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\ComparePackage.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\computerhardwareids.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\convert-moftoprovider.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\cppwinrt.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\ctrpp.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\DeployUtil.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\dxc.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\dxcapsviewer.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\espexe.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\extidgen.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\filetypeverifier.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\filtdump.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\filtreg.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\ftquery.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\fxc.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\gamesaveutil.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\genmanifest.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\graphedt.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\ifilttst.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\inspect.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\isxps.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\jsconstraintdebug.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\makeappx.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\makecat.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\MakeCert.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\makepri.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\mbidgenerator.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\mc.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\mdmerge.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\mftrace.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\midl.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\midlc.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\midlrt.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\mt.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\muirct.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\oleview.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\PackageEditor.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\pktextract.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\pvk2pfx.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\rc.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\regwinmd.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\signtool.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\SkTool.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\StoreUploader.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\TB3x.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\topoedit.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\tracefmt.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\tracelog.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\tracepdb.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\traceview.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\tracewpp.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\uuidgen.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\veiid.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\vsdiagview.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\vshadow.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\vssagent.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\vsstrace.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\vstorcontrol.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\vswriter.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\WinAppDeployCmd.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\winmdidl.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\wsdcodegen.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\wsddebug_client.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\wsddebug_host.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\wstracedump.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\wstraceutil.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\wsutil.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\xpsanalyzer.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\xpsconverter.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\AccChecker\AccCheckConsole.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\AccChecker\acccheckui.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\UIAVerify\VisualUIAVerifyNative.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\accevent.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\adpcmencode3.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\betest.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\cameraprofiletool.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\cert2spc.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\certmgr.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\ComparePackage.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\computerhardwareids.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\convert-moftoprovider.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\cppwinrt.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\ctrpp.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\DeployUtil.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\dxc.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\dxcapsviewer.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\espexe.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\extidgen.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\filetypeverifier.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\filtdump.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\filtreg.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\ftquery.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\fxc.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\gc.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\genmanifest.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\graphedt.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\ifilttst.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\inspect.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\isxps.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\jsconstraintdebug.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\makeappx.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\makecat.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\MakeCert.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\makepri.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\mbidgenerator.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\mc.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\mdmerge.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\mftrace.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\midl.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\midlc.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\midlrt.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\MsiCert.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\MsiDb.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\MsiFiler.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\MsiInfo.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\Msimerg.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\MsiMsp.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\MsiTran.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\mt.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\muirct.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\oleview.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\PackageEditor.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\pktextract.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\pvk2pfx.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\rc.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\regwinmd.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\signtool.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\StoreUploader.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\TB3x.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\topoedit.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\tracefmt.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\tracelog.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\tracepdb.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\traceview.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\tracewpp.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\uicc.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\uuidgen.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\vsdiagview.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\vshadow.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\vssagent.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\vsstrace.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\vstorcontrol.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\vswriter.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\WiLogUtl.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\WinAppDeployCmd.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\winmdidl.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\wsdcodegen.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\wsddebug_client.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\wsddebug_host.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\wstracedump.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\wstraceutil.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\wsutil.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\xpsanalyzer.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\xpsconverter.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\AccChecker\AccCheckConsole.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\AccChecker\acccheckui.exe
+C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86\UIAVerify\VisualUIAVerifyNative.exe
+C:\Program Files (x86)\Windows Kits\10\Redist\D3D\arm64\dxc.exe
+C:\Program Files (x86)\Windows Kits\10\Redist\D3D\x64\dxc.exe
+C:\Program Files (x86)\Windows Kits\10\Redist\D3D\x86\dxc.exe
+C:\Program Files (x86)\Windows Kits\10\Testing\Runtimes\TAEF\Conduit.Broker.Host.exe
+C:\Program Files (x86)\Windows Kits\10\Testing\Runtimes\TAEF\TE.exe
+C:\Program Files (x86)\Windows Kits\10\Testing\Runtimes\TAEF\TE.ManagedHost.exe
+C:\Program Files (x86)\Windows Kits\10\Testing\Runtimes\TAEF\TE.ProcessHost.exe
+C:\Program Files (x86)\Windows Kits\10\Testing\Runtimes\TAEF\TE.ProcessHost.UAP.exe
+C:\Program Files (x86)\Windows Kits\10\Testing\Runtimes\TAEF\MinTe\Conduit.Broker.Host.exe
+C:\Program Files (x86)\Windows Kits\10\Testing\Runtimes\TAEF\MinTe\TE.exe
+C:\Program Files (x86)\Windows Kits\10\Testing\Runtimes\TAEF\MinTe\TE.ProcessHost.exe
+C:\Program Files (x86)\Windows Kits\10\Testing\Runtimes\TAEF\MinTe\TE.ProcessHost.UAP.exe
+C:\Program Files (x86)\Windows Kits\10\Testing\Runtimes\TAEF\x64\Conduit.Broker.Host.exe
+C:\Program Files (x86)\Windows Kits\10\Testing\Runtimes\TAEF\x64\TE.exe
+C:\Program Files (x86)\Windows Kits\10\Testing\Runtimes\TAEF\x64\TE.ManagedHost.exe
+C:\Program Files (x86)\Windows Kits\10\Testing\Runtimes\TAEF\x64\TE.ProcessHost.exe
+C:\Program Files (x86)\Windows Kits\10\Testing\Runtimes\TAEF\x64\TE.ProcessHost.UAP.exe
+C:\Program Files (x86)\Windows Kits\10\Testing\Runtimes\TAEF\x64\Wex.Services.exe
+C:\Program Files (x86)\Windows Kits\10\Testing\Runtimes\TAEF\x64\MinTe\Conduit.Broker.Host.exe
+C:\Program Files (x86)\Windows Kits\10\Testing\Runtimes\TAEF\x64\MinTe\TE.exe
+C:\Program Files (x86)\Windows Kits\10\Testing\Runtimes\TAEF\x64\MinTe\TE.ProcessHost.exe
+C:\Program Files (x86)\Windows Kits\10\Testing\Runtimes\TAEF\x64\MinTe\TE.ProcessHost.UAP.exe
+C:\Program Files (x86)\Windows Kits\10\Testing\Runtimes\TAEF\x64\MinTe\Wex.Services.exe
+C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\symcachegen.exe
+C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\wpa.exe
+C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\wpaexporter.exe
+C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\wpr.exe
+C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\WPRUI.exe
+C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\xbootmgr.exe
+C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\xbootmgrsleep.exe
+C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\xperf.exe
+C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\gpuview\GPUView.exe
+C:\Program Files (x86)\Windows Mail\wab.exe
+C:\Program Files (x86)\Windows Mail\wabmig.exe
+C:\Program Files (x86)\Windows Media Player\setup_wm.exe
+C:\Program Files (x86)\Windows Media Player\wmlaunch.exe
+C:\Program Files (x86)\Windows Media Player\wmpconfig.exe
+C:\Program Files (x86)\Windows Media Player\wmplayer.exe
+C:\Program Files (x86)\Windows Media Player\wmprph.exe
+C:\Program Files (x86)\Windows Media Player\wmpshare.exe
+C:\Program Files (x86)\Windows NT\Accessories\wordpad.exe
+C:\Program Files (x86)\Windows Photo Viewer\ImagingDevices.exe
+C:\Users\USER\AppData\Local\Programs\Arduino IDE\Arduino IDE.exe
+C:\Users\USER\AppData\Local\Programs\Arduino IDE\Uninstall Arduino IDE.exe
+C:\Users\USER\AppData\Local\Programs\Arduino IDE\resources\elevate.exe
+C:\Users\USER\AppData\Local\Programs\Arduino IDE\resources\app\lib\backend\windows-trash.exe
+C:\Users\USER\AppData\Local\Programs\Arduino IDE\resources\app\lib\backend\native\rg.exe
+C:\Users\USER\AppData\Local\Programs\Arduino IDE\resources\app\lib\backend\resources\arduino-cli.exe
+C:\Users\USER\AppData\Local\Programs\Arduino IDE\resources\app\lib\backend\resources\arduino-fwuploader.exe
+C:\Users\USER\AppData\Local\Programs\Arduino IDE\resources\app\lib\backend\resources\arduino-language-server.exe
+C:\Users\USER\AppData\Local\Programs\Arduino IDE\resources\app\lib\backend\resources\clang-format.exe
+C:\Users\USER\AppData\Local\Programs\Arduino IDE\resources\app\lib\backend\resources\clangd.exe
+C:\Users\USER\AppData\Local\Programs\Arduino IDE\resources\app\lib\build\Release\winpty-agent.exe
+C:\Users\USER\AppData\Local\Programs\bluebook\Bluebook.exe
+C:\Users\USER\AppData\Local\Programs\bluebook\Uninstall Bluebook.exe
+C:\Users\USER\AppData\Local\Programs\bluestacks-services\BlueStacksServices.exe
+C:\Users\USER\AppData\Local\Programs\bluestacks-services\Uninstall BlueStacksServices.exe
+C:\Users\USER\AppData\Local\Programs\bluestacks-services\resources\elevate.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\bin\gdbus.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\bin\gegl.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\bin\gimp-3.0.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\bin\gimp-3.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\bin\gimp-console-3.0.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\bin\gimp-console-3.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\bin\gimp-console.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\bin\gimp-debug-tool-3.0.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\bin\gimp-debug-tool-3.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\bin\gimp-debug-tool.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\bin\gimp-script-fu-interpreter-3.0.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\bin\gimp-test-clipboard-3.0.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\bin\gimp-test-clipboard-3.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\bin\gimp-test-clipboard.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\bin\gimp.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\bin\gimptool-3.0.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\bin\gimptool-3.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\bin\gimptool.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\bin\gspawn-win64-helper-console.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\bin\gspawn-win64-helper.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\bin\python.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\bin\pythonw.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\extensions\org.gimp.extension.goat-exercises\goat-exercise-c.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\extensions\org.gimp.extension.goat-exercises\goat-exercise-vala.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\align-layers\align-layers.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\animation-optimize\animation-optimize.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\animation-play\animation-play.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\blinds\blinds.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\border-average\border-average.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\busy-dialog\busy-dialog.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\checkerboard\checkerboard.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\cml-explorer\cml-explorer.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\colormap-remap\colormap-remap.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\compose\compose.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\contrast-retinex\contrast-retinex.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\crop-zealous\crop-zealous.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\curve-bend\curve-bend.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\decompose\decompose.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\depth-merge\depth-merge.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\despeckle\despeckle.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\destripe\destripe.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-aa\file-aa.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-bmp\file-bmp.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-cel\file-cel.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-compressor\file-compressor.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-csource\file-csource.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-darktable\file-darktable.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-dds\file-dds.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-dicom\file-dicom.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-exr\file-exr.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-farbfeld\file-farbfeld.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-faxg3\file-faxg3.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-fits\file-fits.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-fli\file-fli.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-gbr\file-gbr.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-gegl\file-gegl.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-gif-export\file-gif-export.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-gif-load\file-gif-load.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-gih\file-gih.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-glob\file-glob.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-header\file-header.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-heif\file-heif.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-html-table\file-html-table.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-icns\file-icns.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-ico\file-ico.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-iff\file-iff.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-jp2-load\file-jp2-load.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-jpeg\file-jpeg.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-jpegxl\file-jpegxl.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-lnk\file-lnk.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-mng\file-mng.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-pat\file-pat.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-pcx\file-pcx.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-pdf-export\file-pdf-export.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-pdf-load\file-pdf-load.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-pix\file-pix.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-png\file-png.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-pnm\file-pnm.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-ps\file-ps.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-psd\file-psd.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-psp\file-psp.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-qoi\file-qoi.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-raw-data\file-raw-data.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-raw-placeholder\file-raw-placeholder.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-rawtherapee\file-rawtherapee.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-sgi\file-sgi.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-sunras\file-sunras.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-svg\file-svg.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-tga\file-tga.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-tiff\file-tiff.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-wbmp\file-wbmp.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-webp\file-webp.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-wmf\file-wmf.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-xbm\file-xbm.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-xpm\file-xpm.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\file-xwd\file-xwd.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\film\film.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\flame\flame.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\fractal-explorer\fractal-explorer.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\gfig\gfig.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\gimpressionist\gimpressionist.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\gradient-flare\gradient-flare.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\gradient-map\gradient-map.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\grid\grid.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\guillotine\guillotine.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\help\help.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\hot\hot.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\ifs-compose\ifs-compose.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\imagemap\imagemap.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\jigsaw\jigsaw.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\lighting\lighting.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\map-object\map-object.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\metadata-editor\metadata-editor.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\metadata-viewer\metadata-viewer.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\nl-filter\nl-filter.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\pagecurl\pagecurl.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\plugin-browser\plugin-browser.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\print\print.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\procedure-browser\procedure-browser.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\qbist\qbist.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\sample-colorize\sample-colorize.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\screenshot\screenshot.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\script-fu\script-fu.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\script-fu-server\script-fu-server.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\selection-to-path\selection-to-path.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\smooth-palette\smooth-palette.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\sparkle\sparkle.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\sphere-designer\sphere-designer.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\tile\tile.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\tile-small\tile-small.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\twain\twain.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\unit-editor\unit-editor.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\van-gogh-lic\van-gogh-lic.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\warp\warp.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\wavelet-decompose\wavelet-decompose.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\gimp\3.0\plug-ins\web-browser\web-browser.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\python3.12\site-packages\lldb\lldb-argdumper.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\python3.12\site-packages\setuptools\cli-64.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\python3.12\site-packages\setuptools\gui-64.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\python3.12\venv\scripts\nt\python.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\lib\python3.12\venv\scripts\nt\pythonw.exe
+C:\Users\USER\AppData\Local\Programs\GIMP 3\uninst\unins000.exe
+C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\unins000.exe
+C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\unins001.exe
+C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\bin\code-tunnel.exe
+C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\resources\app\node_modules\@vscode\ripgrep\bin\rg.exe
+C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\resources\app\node_modules\@vscode\vsce-sign\bin\vsce-sign.exe
+C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\resources\app\node_modules\node-pty\build\Release\winpty-agent.exe
+C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\resources\app\node_modules\node-pty\build\Release\conpty\OpenConsole.exe
+C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\tools\inno_updater.exe
+C:\Users\USER\AppData\Local\Programs\Python\Launcher\py.exe
+C:\Users\USER\AppData\Local\Programs\Python\Launcher\pyw.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\python.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\pythonw.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Lib\site-packages\pip\_vendor\distlib\t32.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Lib\site-packages\pip\_vendor\distlib\t64-arm.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Lib\site-packages\pip\_vendor\distlib\t64.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Lib\site-packages\pip\_vendor\distlib\w32.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Lib\site-packages\pip\_vendor\distlib\w64-arm.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Lib\site-packages\pip\_vendor\distlib\w64.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Lib\site-packages\pythonwin\Pythonwin.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Lib\site-packages\setuptools\cli-32.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Lib\site-packages\setuptools\cli-64.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Lib\site-packages\setuptools\cli-arm64.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Lib\site-packages\setuptools\cli.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Lib\site-packages\setuptools\gui-32.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Lib\site-packages\setuptools\gui-64.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Lib\site-packages\setuptools\gui-arm64.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Lib\site-packages\setuptools\gui.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Lib\site-packages\win32\pythonservice.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Lib\venv\scripts\nt\python.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Lib\venv\scripts\nt\pythonw.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\clear_comtypes_cache.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\ct2-fairseq-converter.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\ct2-marian-converter.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\ct2-openai-gpt2-converter.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\ct2-opennmt-py-converter.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\ct2-opennmt-tf-converter.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\ct2-opus-mt-converter.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\ct2-transformers-converter.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\estimator_ckpt_converter.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\f2py.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\flask.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\fonttools.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\google-oauthlib-tool.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\hf.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\httpx.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\import_pb_to_tensorboard.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\markdown-it.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\markdown_py.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\normalizer.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\onnxruntime_test.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\pip.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\pip3.11.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\pip3.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\pyav.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\pyftmerge.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\pyftsubset.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\pygmentize.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\pyrsa-decrypt.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\pyrsa-encrypt.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\pyrsa-keygen.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\pyrsa-priv2pub.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\pyrsa-sign.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\pyrsa-verify.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\pywin32_postinstall.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\pywin32_testall.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\saved_model_cli.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\tensorboard.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\tflite_convert.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\tf_upgrade_v2.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\tiny-agents.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\toco.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\toco_from_protos.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\tqdm.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\ttx.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\typer.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\wheel.exe
+C:\Users\USER\AppData\Local\Programs\Python\Python311\tcl\nmake\x86_64-w64-mingw32-nmakehlp.exe
+C:\Users\USER\AppData\Local\Programs\Trae\Trae.exe
+C:\Users\USER\AppData\Local\Programs\Trae\unins000.exe
+C:\Users\USER\AppData\Local\Programs\Trae\resources\app\bin\manager.exe
+C:\Users\USER\AppData\Local\Programs\Trae\resources\app\bin\trae-helper.exe
+C:\Users\USER\AppData\Local\Programs\Trae\resources\app\node_modules\@byted-fe\fd-win32-x64\bin\fd.exe
+C:\Users\USER\AppData\Local\Programs\Trae\resources\app\node_modules\@byted-fe\ripgrep-win32-x64\bin\rg.exe
+C:\Users\USER\AppData\Local\Programs\Trae\resources\app\node_modules\@vscode\ripgrep\bin\rg.exe
+C:\Users\USER\AppData\Local\Programs\Trae\resources\app\node_modules\node-pty\build\Release\winpty-agent.exe
+C:\Users\USER\AppData\Local\Programs\Trae\resources\app\node_modules\node-pty\build\Release\conpty\OpenConsole.exe
+C:\Users\USER\AppData\Local\Programs\Trae\tools\inno_updater.exe

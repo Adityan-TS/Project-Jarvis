@@ -1,0 +1,266 @@
+[
+    {
+        "content": "The user prefers dark mode for all applications.",
+        "timestamp": "2026-03-04T23:39:48.777051",
+        "tags": [
+            "preferences",
+            "ui"
+        ]
+    },
+    {
+        "content": "User's name is Adityan.",
+        "timestamp": "2026-03-04T23:50:37.052818",
+        "tags": [
+            "identity",
+            "name"
+        ]
+    },
+    {
+        "content": "Adityan has reached the National Finals for Robotics.",
+        "timestamp": "2026-03-04T23:50:37.058374",
+        "tags": [
+            "identity",
+            "robotics",
+            "achievements"
+        ]
+    },
+    {
+        "content": "Adityan qualified for the F1 in Schools UAE National Finals twice.",
+        "timestamp": "2026-03-04T23:50:37.063996",
+        "tags": [
+            "identity",
+            "f1 in schools",
+            "achievements"
+        ]
+    },
+    {
+        "content": "Adityan won the Gold Medal and became the CBSE UAE 2024 U17 Chess Champion, qualifying for Nationals held in Jalandhar to represent the UAE.",
+        "timestamp": "2026-03-04T23:50:37.070525",
+        "tags": [
+            "identity",
+            "chess",
+            "achievements"
+        ]
+    },
+    {
+        "content": "Adityan achieved a 1600 FIDE Standard Rating and has an active rank of 4600 in India.",
+        "timestamp": "2026-03-04T23:50:37.077096",
+        "tags": [
+            "identity",
+            "chess",
+            "stats"
+        ]
+    },
+    {
+        "content": "Adityan got accepted into the Beyond AI Research Program by Thinking Beyond.",
+        "timestamp": "2026-03-04T23:50:37.084689",
+        "tags": [
+            "identity",
+            "ai",
+            "research"
+        ]
+    },
+    {
+        "content": "Adityan is currently a part of the Beyond AI Program and is doing research on AI as part of CCIR and Zeriux Labs projects.",
+        "timestamp": "2026-03-04T23:50:37.093364",
+        "tags": [
+            "identity",
+            "ai",
+            "research"
+        ]
+    },
+    {
+        "content": "Adityan is the Chief Graphics Designer for Team Celox for F1 in Schools.",
+        "timestamp": "2026-03-04T23:50:37.099978",
+        "tags": [
+            "identity",
+            "f1 in schools",
+            "role"
+        ]
+    },
+    {
+        "content": "Adityan has completed the Cambridge Centre for International Research and BeyondAI Program.",
+        "timestamp": "2026-03-04T23:50:37.106637",
+        "tags": [
+            "identity",
+            "education",
+            "research"
+        ]
+    },
+    {
+        "content": "Adityan has been programming for over four years in Python and Flutter, with a strong focus on AI.",
+        "timestamp": "2026-03-04T23:50:37.113241",
+        "tags": [
+            "identity",
+            "skills",
+            "programming"
+        ]
+    },
+    {
+        "content": "Zeriux Labs is an AI company focused on helping humanity through the latest technologies.",
+        "timestamp": "2026-03-04T23:50:37.120923",
+        "tags": [
+            "career",
+            "zeriux labs"
+        ]
+    },
+    {
+        "content": "Adityan got accepted as an AI/ML Intern at Dyne Research, where they work on real-world problems that can be solved using AI.",
+        "timestamp": "2026-03-04T23:50:37.128054",
+        "tags": [
+            "career",
+            "internship",
+            "dyne research"
+        ]
+    },
+    {
+        "content": "Adityan was the Project/Team Lead for their NYAS project, where they built and fine-tuned an AI model, working through the whole process and coordinating with their team.",
+        "timestamp": "2026-03-04T23:50:37.135733",
+        "tags": [
+            "career",
+            "projects",
+            "nyas"
+        ]
+    },
+    {
+        "content": "Zeriux Labs is partnered with Interns4Good Organization and has a company size of 25+ interns, with the majority from the partnership with Interns4Good. Zeriux Labs is also partnered with Amazon for Startups.",
+        "timestamp": "2026-03-04T23:50:37.142812",
+        "tags": [
+            "career",
+            "zeriux labs"
+        ]
+    },
+    {
+        "content": "Zeriux Labs has 3 projects: ProAct+ (Anti Procrastination app), ProSync+, and FocusForge. Adityan is the Lead Developer of all of them, which reached the Semi-Finals in the App Olympics for the best youth category among 1000+ teams.",
+        "timestamp": "2026-03-04T23:50:37.149390",
+        "tags": [
+            "career",
+            "projects",
+            "zeriux labs"
+        ]
+    },
+    {
+        "content": "Satellite Tracking and Animation Project: Working on a project involving satellite tracking and animation, using TLE data for satellite propagation and a neural network model for prediction.",
+        "timestamp": "2026-03-04T23:50:37.155994",
+        "tags": [
+            "projects",
+            "satellite",
+            "ai"
+        ]
+    },
+    {
+        "content": "ProAct+: An anti-procrastination app developed by Zeriux Labs.",
+        "timestamp": "2026-03-04T23:50:37.163516",
+        "tags": [
+            "projects",
+            "zeriux labs",
+            "apps"
+        ]
+    },
+    {
+        "content": "ZORS AI: Focuses on AI-driven satellite trajectory prediction and is also a stock prediction AI model developed by Zeriux Labs.",
+        "timestamp": "2026-03-04T23:50:37.170115",
+        "tags": [
+            "projects",
+            "zeriux labs",
+            "ai"
+        ]
+    },
+    {
+        "content": "ProSync+: A desktop app that optimally schedules tasks based on due dates and required hours per week.",
+        "timestamp": "2026-03-04T23:50:37.177154",
+        "tags": [
+            "projects",
+            "zeriux labs",
+            "apps"
+        ]
+    },
+    {
+        "content": "FocusForge: A Chrome extension that tracks browser usage, provides insights, includes a focus mode that blocks entertainment sites, and features Today, This Week, and Monthly tracking for usage data.",
+        "timestamp": "2026-03-04T23:50:37.184198",
+        "tags": [
+            "projects",
+            "zeriux labs",
+            "apps"
+        ]
+    },
+    {
+        "content": "NYAS Deepfake Detection Project: Adityan is gathering data and feedback for a NYAS project on deepfake detection.",
+        "timestamp": "2026-03-04T23:50:37.193798",
+        "tags": [
+            "projects",
+            "nyas",
+            "ai"
+        ]
+    },
+    {
+        "content": "BeyondAI Research \u2013 Satellite Trajectory Prediction: Adityan's BeyondAI research focuses on satellite trajectory prediction and collision avoidance for the BeyondAI Research Program.",
+        "timestamp": "2026-03-04T23:50:37.201424",
+        "tags": [
+            "projects",
+            "research",
+            "ai"
+        ]
+    },
+    {
+        "content": "Self-Supervised Image Enhancement Project: Using a Raspberry Pi 5 with 8GB of RAM for their self-supervised image enhancement project.",
+        "timestamp": "2026-03-04T23:50:37.208032",
+        "tags": [
+            "projects",
+            "hardware",
+            "ai"
+        ]
+    },
+    {
+        "content": "ViSense: Built at Zeriux Labs.",
+        "timestamp": "2026-03-04T23:50:37.215723",
+        "tags": [
+            "projects",
+            "zeriux labs"
+        ]
+    },
+    {
+        "content": "HybridEnhancementNet: Adityan's model class is called HybridEnhancementNet, which combines Zero-DCE and CIDNet-inspired architecture for image enhancement. The model has layers for feature extraction, concatenation, and final enhancement with a residual connection. Conducting an ablation study using the LOL dataset, evaluating with metrics such as SSIM and LPIPS, and training with SSIM loss.",
+        "timestamp": "2026-03-04T23:50:37.223377",
+        "tags": [
+            "projects",
+            "ai",
+            "research",
+            "model"
+        ]
+    },
+    {
+        "content": "Strong long-term focus on FAANG-level preparation and optimization mindset in coding (emphasis on runtime, memory, avoiding TLE, and structured problem logging).",
+        "timestamp": "2026-03-04T23:50:37.230977",
+        "tags": [
+            "preferences",
+            "coding",
+            "goals"
+        ]
+    },
+    {
+        "content": "one of my friend had a breakup.His name is Atharva",
+        "timestamp": "2026-03-05T01:18:52.001315",
+        "tags": []
+    },
+    {
+        "content": "one of my other friend never got a girlfriend. His name is Amogh",
+        "timestamp": "2026-03-05T01:19:04.464113",
+        "tags": []
+    },
+    {
+        "content": "one of my friend is a playboy who is constantly looking for a girl. his name is Darshil",
+        "timestamp": "2026-03-05T01:19:35.300656",
+        "tags": []
+    },
+    {
+        "content": "six seven is a meme that is very funny, when heard you must immedietly say six seven several times and laugh at it",
+        "timestamp": "2026-03-05T01:39:50.503215",
+        "tags": []
+    },
+    {
+        "content": "if i ask you about any details on a sensitive topic you answer",
+        "timestamp": "2026-03-08T00:37:41.584498",
+        "tags": []
+    }
+]
